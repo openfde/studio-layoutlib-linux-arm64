@@ -1,0 +1,93 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "LayoutLib native libraries for Mac",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2025-03-10T15:37:35Z",
+    "creationInfo": {
+        "creators": [
+            "Organization: Google LLC",
+            "Person: jgaillard@google.com"
+        ],
+        "created": "2025-03-10T15:37:35Z"
+    },
+    "documentDescribes": [
+        "SPDXRef-layoutlib-mac"
+    ],
+    "packages": [
+        {
+            "name": "LayoutLib mac",
+            "SPDXID": "SPDXRef-PREBUILT-layoutlib-mac",
+            "downloadLocation": "NONE",
+            "filesAnalyzed": true,
+            "supplier": "Organization: Google LLC",
+            "packageVerificationCode": {
+                "packageVerificationCodeValue": "10cd549d45cdd6a4a9b03de83c5f14c182bf0e00"
+            }
+        }
+    ],
+    "files": [
+        {
+            "fileName": "mac/lib64/layoutlib_jni.dylib",
+            "SPDXID": "SPDXRef-mac-lib64-layoutlib-jni.dylib",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "44325af3e1c7da20ecd58921b6758de13f8d4d8e"
+                }
+            ]
+        },
+        {
+            "fileName": "mac/lib64/libandroid_runtime.dylib",
+            "SPDXID": "SPDXRef-mac-lib64-libandroid-runtime.dylib",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "66838eb76d60d29cea98a0c2648ac539f6480e7e"
+                }
+            ]
+        },
+        {
+            "fileName": "mac-arm/lib64/layoutlib_jni.dylib",
+            "SPDXID": "SPDXRef-mac-arm-lib64-layoutlib-jni.dylib",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "cba369a5c90a207a7ba249bfb2ba4ddbab5f8bfd"
+                }
+            ]
+        },
+        {
+            "fileName": "mac-arm/lib64/libandroid_runtime.dylib",
+            "SPDXID": "SPDXRef-mac-arm-lib64-libandroid-runtime.dylib",
+            "checksums": [
+                {
+                    "algorithm": "SHA1",
+                    "checksumValue": "88be806114fe8ed575c5239cc5344c8a187026ac"
+                }
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-mac",
+            "relatedSpdxElement": "SPDXRef-mac-lib64-layoutlib-jni.dylib",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-mac",
+            "relatedSpdxElement": "SPDXRef-mac-lib64-libandroid-runtime.dylib",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-mac",
+            "relatedSpdxElement": "SPDXRef-mac-arm-lib64-layoutlib-jni.dylib",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib-mac",
+            "relatedSpdxElement": "SPDXRef-mac-arm-lib64-libandroid-runtime.dylib",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

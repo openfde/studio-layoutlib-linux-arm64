@@ -1,0 +1,70 @@
+{
+    "spdxVersion": "SPDX-2.3",
+    "dataLicense": "CC0-1.0",
+    "SPDXID": "SPDXRef-DOCUMENT",
+    "name": "LayoutLib",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2025-03-10T15:37:35Z",
+    "creationInfo": {
+        "creators": [
+            "Organization: Google LLC",
+            "Person: jgaillard@google.com"
+        ],
+        "created": "2025-03-10T15:37:35Z"
+    },
+    "externalDocumentRefs": [
+        {
+            "externalDocumentId": "DocumentRef-layoutlib",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/Android/sdk_phone64_arm64/emu64a:15/ALR2.241014.024/13187543:userdebug/test-keys/layoutlib",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "e84af1f0429f29f5122fcbb062f0c4ecb8a71afe"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-layoutlib-mac",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2025-03-10T15:37:35Z",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "b899b929a287290fd3a21ed6b81ff4e5699a340b"
+            }
+        },
+        {
+            "externalDocumentId": "DocumentRef-framework-res",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2025-03-10T15:37:35Z",
+            "checksum": {
+                "algorithm": "SHA1",
+                "checksumValue": "032d7286079e641f7356643a080857b6262927b8"
+            }
+        }
+    ],
+    "documentDescribes": [
+        "SPDXRef-PREBUILT-layoutlib"
+    ],
+    "packages": [
+        {
+            "name": "LayoutLib",
+            "SPDXID": "SPDXRef-PREBUILT-layoutlib",
+            "downloadLocation": "NONE",
+            "filesAnalyzed": false,
+            "supplier": "Organization: Google LLC"
+        }
+    ],
+    "files": [],
+    "relationships": [
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib",
+            "relatedSpdxElement": "DocumentRef-layoutlib:SPDXRef-layoutlib",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib",
+            "relatedSpdxElement": "DocumentRef-layoutlib-mac:SPDXRef-PREBUILT-layoutlib-mac",
+            "relationshipType": "CONTAINS"
+        },
+        {
+            "spdxElementId": "SPDXRef-PREBUILT-layoutlib",
+            "relatedSpdxElement": "DocumentRef-framework-res:SPDXRef-PREBUILT-framework-res",
+            "relationshipType": "CONTAINS"
+        }
+    ]
+}

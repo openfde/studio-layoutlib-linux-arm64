@@ -28,7 +28,7 @@ please see styles_device_defaults.xml.
                         PLEASE READ
 ===============================================================
  -->
-<resources>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Preference styles -->
     <eat-comment/>
 
@@ -474,14 +474,7 @@ please see styles_device_defaults.xml.
 
     <style name="TextAppearance.Material.Notification.Title">
         <item name="textColor">@color/notification_primary_text_color_current</item>
-        <item name="fontFamily">sans-serif-medium</item>
         <item name="textSize">@dimen/notification_title_text_size</item>
-    </style>
-
-    <style name="TextAppearance.Material.Notification.BigTitle">
-        <item name="textColor">@color/notification_primary_text_color_current</item>
-        <item name="fontFamily">sans-serif-medium</item>
-        <item name="textSize">@dimen/notification_big_title_text_size</item>
     </style>
 
     <style name="TextAppearance.Material.Notification.Line2">
@@ -501,6 +494,15 @@ please see styles_device_defaults.xml.
     <style name="TextAppearance.Material.ListItemSecondary" parent="TextAppearance.Material.Body1" />
 
     <style name="Widget.Material.Notification.ProgressBar" parent="Widget.Material.Light.ProgressBar.Horizontal" />
+
+    <style name="Widget.Material.Notification.NotificationProgressBar" parent="Widget.Material.Light.ProgressBar.Horizontal">
+        <item name="segMinWidth">@dimen/notification_progress_segments_min_width</item>
+        <item name="segSegGap">@dimen/notification_progress_segSeg_gap</item>
+        <item name="segPointGap">@dimen/notification_progress_segPoint_gap</item>
+        <item name="progressDrawable">@drawable/notification_progress</item>
+        <item name="trackerHeight">@dimen/notification_progress_tracker_height</item>
+        <item name="indeterminateDrawable">@drawable/notification_progress_indeterminate_horizontal_material</item>
+    </style>
 
     <style name="Widget.Material.Notification.Text" parent="Widget.Material.Light.TextView">
         <item name="lineHeight">20sp</item>
@@ -1300,15 +1302,5 @@ please see styles_device_defaults.xml.
     </style>
 
     <style name="DialogWindowTitle.Material.Light" />
-
-    <style name="Notification.Header" parent="">
-        <item name="paddingTop">@dimen/notification_header_padding_top</item>
-        <item name="paddingBottom">@dimen/notification_header_padding_bottom</item>
-        <item name="layout_marginBottom">@dimen/notification_header_margin_bottom</item>
-        <item name="paddingStart">@dimen/notification_content_margin_start</item>
-        <item name="paddingEnd">@dimen/notification_content_margin_end</item>
-        <item name="gravity">top</item>
-    </style>
-
 
 </resources>

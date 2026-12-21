@@ -95,8 +95,6 @@
   <java-symbol type="id" name="find" />
   <java-symbol type="id" name="fullscreenArea" />
   <java-symbol type="id" name="group_divider" />
-  <java-symbol type="id" name="hard_keyboard_section" />
-  <java-symbol type="id" name="hard_keyboard_switch" />
   <java-symbol type="id" name="headers" />
   <java-symbol type="id" name="hour" />
   <java-symbol type="id" name="icon" />
@@ -210,7 +208,6 @@
   <java-symbol type="id" name="action2" />
   <java-symbol type="id" name="action3" />
   <java-symbol type="id" name="action4" />
-  <java-symbol type="id" name="notification_media_content" />
   <java-symbol type="id" name="big_picture" />
   <java-symbol type="id" name="big_text" />
   <java-symbol type="id" name="chronometer" />
@@ -221,9 +218,30 @@
   <java-symbol type="id" name="inbox_text4" />
   <java-symbol type="id" name="inbox_text5" />
   <java-symbol type="id" name="inbox_text6" />
+  <java-symbol type="id" name="metric_view_0" />
+  <java-symbol type="id" name="metric_view_1" />
+  <java-symbol type="id" name="metric_view_2" />
+  <java-symbol type="id" name="metric_label_0" />
+  <java-symbol type="id" name="metric_label_1" />
+  <java-symbol type="id" name="metric_label_2" />
+  <java-symbol type="id" name="metric_value_0" />
+  <java-symbol type="id" name="metric_value_1" />
+  <java-symbol type="id" name="metric_value_2" />
+  <java-symbol type="fraction" name="notification_single_metric_value_max_fraction" />
+  <java-symbol type="fraction" name="notification_single_promoted_metric_value_max_fraction" />
+  <java-symbol type="id" name="metric_value_container" />
+  <java-symbol type="id" name="metric_chronometer_0" />
+  <java-symbol type="id" name="metric_chronometer_1" />
+  <java-symbol type="id" name="metric_chronometer_2" />
+  <java-symbol type="id" name="alt_title" />
+  <java-symbol type="id" name="alt_subtext" />
+  <java-symbol type="id" name="bridging_app_icon" />
+  <java-symbol type="id" name="app_name_text_divider" />
   <java-symbol type="id" name="status_bar_latest_event_content" />
   <java-symbol type="id" name="notification_main_column" />
   <java-symbol type="id" name="notification_headerless_view_column" />
+  <java-symbol type="id" name="notification_progress_start_icon" />
+  <java-symbol type="id" name="notification_progress_end_icon" />
   <java-symbol type="id" name="sms_short_code_confirm_message" />
   <java-symbol type="id" name="sms_short_code_detail_layout" />
   <java-symbol type="id" name="sms_short_code_detail_message" />
@@ -241,6 +259,7 @@
   <java-symbol type="id" name="phishing_alert" />
   <java-symbol type="id" name="profile_badge" />
   <java-symbol type="id" name="alerted_icon" />
+  <java-symbol type="id" name="extra_topline_content" />
   <java-symbol type="id" name="transitionPosition" />
   <java-symbol type="id" name="selection_start_handle" />
   <java-symbol type="id" name="selection_end_handle" />
@@ -250,12 +269,13 @@
   <java-symbol type="id" name="mic" />
   <java-symbol type="id" name="overlay" />
   <java-symbol type="id" name="app_ops" />
-  <java-symbol type="id" name="feedback" />
   <java-symbol type="id" name="profile_pager" />
   <java-symbol type="id" name="content_preview_container" />
   <java-symbol type="id" name="profile_tabhost" />
   <java-symbol type="id" name="tabs" />
   <java-symbol type="id" name="tabcontent" />
+  <java-symbol type="id" name="outer_container" />
+  <java-symbol type="id" name="inner_container" />
 
   <java-symbol type="attr" name="actionModeShareDrawable" />
   <java-symbol type="attr" name="alertDialogCenterButtons" />
@@ -289,6 +309,7 @@
   <java-symbol type="integer" name="config_audio_ring_vol_steps" />
   <java-symbol type="integer" name="config_audio_alarm_min_vol" />
   <java-symbol type="bool" name="config_audio_ringer_mode_affects_alarm_stream" />
+  <java-symbol type="bool" name="config_multi_audio_focus_enabled_default" />
   <java-symbol type="bool" name="config_spatial_audio_head_tracking_enabled_default" />
   <java-symbol type="bool" name="config_avoidGfxAccel" />
   <java-symbol type="bool" name="config_bluetooth_address_validation" />
@@ -310,6 +331,9 @@
   <java-symbol type="bool" name="config_disableLockscreenByDefault" />
   <java-symbol type="bool" name="config_enableBurnInProtection" />
   <java-symbol type="bool" name="config_hotswapCapable" />
+  <java-symbol type="integer" name="config_hsumBootStrategy" />
+  <java-symbol type="integer" name="config_hsuActivitiesAllowlistMode" />
+  <java-symbol type="array" name="hsu_allowlist_activities" />
   <java-symbol type="bool" name="config_mms_content_disposition_support" />
   <java-symbol type="bool" name="config_networkSamplingWakesDevice" />
   <java-symbol type="bool" name="config_showMenuShortcutsWhenKeyboardPresent" />
@@ -360,13 +384,21 @@
   <java-symbol type="bool" name="config_speed_up_audio_on_mt_calls" />
   <java-symbol type="bool" name="config_useFixedVolume" />
   <java-symbol type="bool" name="config_isMainUserPermanentAdmin"/>
+  <java-symbol type="bool" name="config_disallowRemovingLastAdminUser"/>
+  <java-symbol type="bool" name="config_supportManagedProfileOnNonMainUser"/>
+  <java-symbol type="bool" name="config_createInitialAdminUserOnHsum"/>
+  <java-symbol type="bool" name="config_experimental_designateMainUser"/>
   <java-symbol type="bool" name="config_canSwitchToHeadlessSystemUser"/>
+  <java-symbol type="bool" name="config_hideUserSwitchingUiDuringSetup"/>
+  <java-symbol type="bool" name="config_enableMultiuserManagement"/>
   <java-symbol type="bool" name="config_enableMultiUserUI"/>
   <java-symbol type="bool" name="config_enableMultipleAdmins"/>
-  <java-symbol type="bool" name="config_bootToHeadlessSystemUser"/>
+  <java-symbol type="bool" name="config_allowAlarmsOnStoppedUsers"/>
+  <java-symbol type="bool" name="config_showNotificationForBackgroundUserAlarms"/>
   <java-symbol type="bool" name="config_omnipresentCommunalUser"/>
   <java-symbol type="bool" name="config_enableNewAutoSelectNetworkUI"/>
   <java-symbol type="bool" name="config_disableUsbPermissionDialogs"/>
+  <java-symbol type="bool" name="config_allowBypassingContentRestrictionSandboxing"/>
   <java-symbol type="dimen" name="config_highResTaskSnapshotScale" />
   <java-symbol type="dimen" name="config_lowResTaskSnapshotScale" />
   <java-symbol type="dimen" name="config_resActivitySnapshotScale" />
@@ -387,6 +419,7 @@
   <java-symbol type="string" name="config_usbAccessoryUriActivity" />
   <java-symbol type="string" name="config_usbConfirmActivity" />
   <java-symbol type="string" name="config_usbResolverActivity" />
+  <java-symbol type="string" name="config_usbAuthorizationActivity" />
   <java-symbol type="string" name="config_sensorUseStartedActivity" />
   <java-symbol type="string" name="config_sensorUseStartedActivity_hwToggle" />
   <java-symbol type="string" name="config_sensorStateChangedActivity" />
@@ -400,6 +433,7 @@
   <java-symbol type="bool" name="config_windowShowCircularMask" />
   <java-symbol type="bool" name="config_predictShowStartingSurface" />
   <java-symbol type="bool" name="config_windowEnableCircularEmulatorDisplayOverlay" />
+  <java-symbol type="bool" name="config_windowEnableScreenBrightnessEmulatorDisplayOverlay" />
   <java-symbol type="bool" name="config_supportMicNearUltrasound" />
   <java-symbol type="bool" name="config_supportSpeakerNearUltrasound" />
   <java-symbol type="bool" name="config_supportAudioSourceUnprocessed" />
@@ -421,15 +455,20 @@
   <java-symbol type="bool" name="config_guestUserAutoCreated" />
   <java-symbol type="bool" name="config_guestUserAllowEphemeralStateChange" />
   <java-symbol type="bool" name="config_localDisplaysMirrorContent" />
+  <java-symbol type="bool" name="config_allowPresentationOnInternalDisplay" />
+  <java-symbol type="bool" name="config_enableSelfKillRecoveryBetweenInternalDisplays" />
   <java-symbol type="bool" name="config_ignoreUdfpsVote" />
   <java-symbol type="bool" name="config_enableProximityService" />
   <java-symbol type="bool" name="config_enableVirtualDeviceManager" />
   <java-symbol type="array" name="config_localPrivateDisplayPorts" />
+  <java-symbol type="array" name="config_localNotStealTopFocusDisplayPorts" />
   <java-symbol type="integer" name="config_defaultDisplayDefaultColorMode" />
   <java-symbol type="bool" name="config_enableAppWidgetService" />
   <java-symbol type="dimen" name="config_pictureInPictureMinAspectRatio" />
   <java-symbol type="dimen" name="config_pictureInPictureMaxAspectRatio" />
   <java-symbol type="integer" name="config_pictureInPictureMaxNumberOfActions" />
+  <java-symbol type="integer" name="config_pictureInPictureMaxTitleLength" />
+  <java-symbol type="integer" name="config_pictureInPictureMaxSubtitleLength" />
   <java-symbol type="dimen" name="config_pictureInPictureExpandedHorizontalHeight" />
   <java-symbol type="dimen" name="config_pictureInPictureExpandedVerticalWidth" />
   <java-symbol type="bool" name="config_dockBigOverlayWindows" />
@@ -489,10 +528,11 @@
   <java-symbol type="integer" name="config_lockSoundVolumeDb" />
   <java-symbol type="integer" name="config_multiuserMaximumUsers" />
   <java-symbol type="integer" name="config_multiuserMaxRunningUsers" />
-  <java-symbol type="integer" name="config_backgroundUserScheduledStopTimeSecs" />
+  <java-symbol type="integer" name="config_backgroundUserConsideredDispensableTimeSecs" />
   <java-symbol type="bool" name="config_multiuserDelayUserDataLocking" />
   <java-symbol type="bool" name="config_multiuserVisibleBackgroundUsers" />
   <java-symbol type="bool" name="config_multiuserVisibleBackgroundUsersOnDefaultDisplay" />
+  <java-symbol type="bool" name="config_multiuserSkipKeyguardWhenSwitchingToUnlockedUsers" />
   <java-symbol type="bool" name="config_enableAppCloningBuildingBlocks" />
   <java-symbol type="bool" name="config_enableTimeoutToDockUserWhenDocked" />
   <java-symbol type="integer" name="config_userTypePackageWhitelistMode"/>
@@ -523,10 +563,15 @@
   <java-symbol type="bool" name="config_hibernationDeletesOatArtifactsEnabled"/>
   <java-symbol type="integer" name="config_defaultAnalogClockSecondsHandFps"/>
   <java-symbol type="bool" name="config_notificationCloseButtonSupported"/>
+  <java-symbol type="bool" name="config_enableColorInversionInSetupWizard" />
+  <java-symbol type="bool" name="config_enableColorDaltonizerInSetupWizard" />
   <java-symbol type="bool" name="config_enableGaiaEducationInPrivateSpace"/>
   <java-symbol type="bool" name="config_enableUdcSysfsUsbStateUpdate"/>
   <java-symbol type="bool" name="config_enableSearchTileHideIllustrationInPrivateSpace"/>
 
+  <java-symbol type="color" name="shade_panel_fg" />
+  <java-symbol type="color" name="shade_panel_bg" />
+  <java-symbol type="color" name="shade_panel_scrim" />
   <java-symbol type="color" name="tab_indicator_text_v4" />
 
   <java-symbol type="dimen" name="accessibility_touch_slop" />
@@ -571,11 +616,12 @@
   <java-symbol type="dimen" name="notification_top_pad_narrow" />
   <java-symbol type="dimen" name="notification_top_pad_large_text" />
   <java-symbol type="dimen" name="notification_top_pad_large_text_narrow" />
-  <java-symbol type="dimen" name="notification_badge_size" />
+  <java-symbol type="dimen" name="notification_2025_badge_size" />
   <java-symbol type="dimen" name="immersive_mode_cling_width" />
   <java-symbol type="dimen" name="accessibility_magnification_indicator_width" />
   <java-symbol type="dimen" name="circular_display_mask_thickness" />
   <java-symbol type="dimen" name="user_icon_size" />
+  <java-symbol type="dimen" name="round_scrollbar_width" />
 
   <java-symbol type="string" name="add_account_button_label" />
   <java-symbol type="string" name="addToDictionary" />
@@ -637,6 +683,7 @@
   <java-symbol type="string" name="auto_data_switch_title" />
   <java-symbol type="string" name="auto_data_switch_content" />
   <java-symbol type="string" name="RestrictedStateContentMsimTemplate" />
+  <java-symbol type="string" name="emergency_calling_do_not_show_again" />
   <java-symbol type="string" name="notification_channel_network_alert" />
   <java-symbol type="string" name="notification_channel_call_forward" />
   <java-symbol type="string" name="notification_channel_emergency_callback" />
@@ -720,6 +767,10 @@
   <java-symbol type="string" name="display_manager_overlay_display_title" />
   <java-symbol type="string" name="elapsed_time_short_format_h_mm_ss" />
   <java-symbol type="string" name="elapsed_time_short_format_mm_ss" />
+  <java-symbol type="string" name="adaptive_low_frequency_less_than_one_minute" />
+  <java-symbol type="string" name="adaptive_low_frequency_neg_less_than_one_minute" />
+  <java-symbol type="string" name="elapsed_time_low_frequency_short_format_h_mm" />
+  <java-symbol type="string" name="elapsed_time_low_frequency_short_format_mm" />
   <java-symbol type="string" name="emailTypeCustom" />
   <java-symbol type="string" name="emailTypeHome" />
   <java-symbol type="string" name="emailTypeMobile" />
@@ -744,6 +795,10 @@
   <java-symbol type="string" name="gpsNotifTitle" />
   <java-symbol type="string" name="gpsVerifNo" />
   <java-symbol type="string" name="gpsVerifYes" />
+  <java-symbol type="string" name="emergency_location_notification_title" />
+  <java-symbol type="string" name="emergency_location_notification_message" />
+  <java-symbol type="string" name="emergency_location_notification_learn_more" />
+  <java-symbol type="string" name="emergency_location_notification_learn_more_url" />
   <java-symbol type="string" name="gsm_alphabet_default_charset" />
   <java-symbol type="string" name="httpError" />
   <java-symbol type="string" name="httpErrorAuth" />
@@ -805,11 +860,18 @@
   <java-symbol type="string" name="package_deleted_device_owner" />
   <java-symbol type="string" name="lockscreen_access_pattern_cell_added" />
   <java-symbol type="string" name="lockscreen_access_pattern_cell_added_verbose" />
+  <java-symbol type="string" name="lockscreen_access_pattern_cell_verbose" />
   <java-symbol type="string" name="lockscreen_access_pattern_cleared" />
   <java-symbol type="string" name="lockscreen_access_pattern_detected" />
   <java-symbol type="string" name="lockscreen_access_pattern_start" />
   <java-symbol type="string" name="lockscreen_emergency_call" />
   <java-symbol type="string" name="lockscreen_return_to_call" />
+  <java-symbol type="string" name="long_press_power_to_turn_off_tv_toast" />
+  <java-symbol type="string" name="supervision_blocked_app_title" />
+  <java-symbol type="string" name="supervision_blocked_app_content" />
+  <java-symbol type="string" name="supervision_unblocked_app_content" />
+  <java-symbol type="integer" name="config_turnOffTvToastSuppressionDelayMs" />
+  <java-symbol type="integer" name="config_turnOffTvToastPostDelayMs" />
   <java-symbol type="string" name="low_memory" />
   <java-symbol type="string" name="mic_access_off_toast" />
   <java-symbol type="string" name="mic_access_on_toast" />
@@ -836,6 +898,7 @@
   <java-symbol type="string" name="number_picker_increment_scroll_mode" />
   <java-symbol type="string" name="old_app_action" />
   <java-symbol type="string" name="older" />
+  <java-symbol type="string" name="open_app_name" />
   <java-symbol type="string" name="orgTypeCustom" />
   <java-symbol type="string" name="orgTypeOther" />
   <java-symbol type="string" name="orgTypeWork" />
@@ -963,7 +1026,9 @@
   <java-symbol type="string" name="scCellularNetworkSecuritySummary" />
   <java-symbol type="string" name="scCellularNetworkSecurityTitle" />
   <java-symbol type="string" name="scCellularNetworkSecurityLearnMore" />
+  <java-symbol type="string" name="scIDIssueSummaryWithCellularID" />
   <java-symbol type="string" name="scIdentifierDisclosureIssueSummary" />
+  <java-symbol type="string" name="scIDIssueSummaryNotificationWithCellularID" />
   <java-symbol type="string" name="scIdentifierDisclosureIssueSummaryNotification" />
   <java-symbol type="string" name="scIdentifierDisclosureIssueTitle" />
   <java-symbol type="string" name="scNullCipherIssueActionGotIt" />
@@ -974,6 +1039,9 @@
   <java-symbol type="string" name="scNullCipherIssueNonEncryptedSummary" />
   <java-symbol type="string" name="scNullCipherIssueNonEncryptedSummaryNotification" />
   <java-symbol type="string" name="scNullCipherIssueNonEncryptedTitle" />
+  <java-symbol type="string" name="cellular_identifier_imsi" />
+  <java-symbol type="string" name="cellular_identifier_imei" />
+  <java-symbol type="string" name="cellular_identifier_suci" />
   <java-symbol type="string" name="selected" />
   <java-symbol type="string" name="sendText" />
   <java-symbol type="string" name="sending" />
@@ -1070,9 +1138,15 @@
   <java-symbol type="string" name="granularity_label_line" />
   <java-symbol type="string" name="default_audio_route_id" />
   <java-symbol type="string" name="default_audio_route_name" />
+  <java-symbol type="string" name="default_audio_route_name_analog" />
+  <java-symbol type="string" name="default_audio_route_name_arc" />
+  <java-symbol type="string" name="default_audio_route_name_aux" />
+  <java-symbol type="string" name="default_audio_route_name_digital" />
   <java-symbol type="string" name="default_audio_route_name_dock_speakers" />
+  <java-symbol type="string" name="default_audio_route_name_earc" />
   <java-symbol type="string" name="default_audio_route_name_external_device" />
   <java-symbol type="string" name="default_audio_route_name_headphones" />
+  <java-symbol type="string" name="default_audio_route_name_hdmi_tv" />
   <java-symbol type="string" name="default_audio_route_name_usb" />
   <java-symbol type="string" name="default_audio_route_category_name" />
   <java-symbol type="string" name="stk_cc_ss_to_dial" />
@@ -1091,6 +1165,8 @@
   <java-symbol type="string" name="media_route_status_in_use" />
   <java-symbol type="string" name="owner_name" />
   <java-symbol type="string" name="guest_name" />
+  <java-symbol type="string" name="headless_system_user_name" />
+  <java-symbol type="string" name="unnamed_user_name" />
   <java-symbol type="string" name="config_chooseAccountActivity" />
   <java-symbol type="string" name="config_chooseTypeAndAccountActivity" />
   <java-symbol type="string" name="config_chooserActivity" />
@@ -1110,6 +1186,7 @@
   <java-symbol type="string" name="managed_profile_label_badge_3" />
   <java-symbol type="string" name="clone_profile_label_badge" />
   <java-symbol type="string" name="private_profile_label_badge" />
+  <java-symbol type="string" name="hsu_label_badge" />
   <java-symbol type="string" name="profile_label_private" />
   <java-symbol type="string" name="profile_label_clone" />
   <java-symbol type="string" name="profile_label_work" />
@@ -1117,6 +1194,7 @@
   <java-symbol type="string" name="profile_label_work_3" />
   <java-symbol type="string" name="profile_label_test" />
   <java-symbol type="string" name="profile_label_communal" />
+  <java-symbol type="string" name="profile_label_supervising" />
   <java-symbol type="string" name="accessibility_label_managed_profile" />
   <java-symbol type="string" name="accessibility_label_private_profile" />
   <java-symbol type="string" name="accessibility_label_clone_profile" />
@@ -1294,6 +1372,8 @@
   <java-symbol type="array" name="vendor_required_apps_managed_device" />
   <java-symbol type="array" name="vendor_required_attestation_certificates" />
   <java-symbol type="string" name="vendor_required_attestation_revocation_list_url" />
+  <java-symbol type="array" name="vendor_required_trust_token_roots" />
+  <java-symbol type="integer" name="vendor_required_trust_token_roots_timestamp" />
   <java-symbol type="array" name="vendor_disallowed_apps_managed_user" />
   <java-symbol type="array" name="vendor_disallowed_apps_managed_profile" />
   <java-symbol type="array" name="vendor_disallowed_apps_managed_device" />
@@ -1301,13 +1381,18 @@
   <java-symbol type="array" name="vendor_cross_profile_apps" />
   <java-symbol type="array" name="policy_exempt_apps" />
   <java-symbol type="array" name="vendor_policy_exempt_apps" />
+  <java-symbol type="array" name="application_hidden_policy_exempt_apps" />
   <java-symbol type="array" name="cloneable_apps" />
   <java-symbol type="array" name="config_securityStatePackages" />
+  <java-symbol type="array" name="stoppable_fgs_system_apps" />
+  <java-symbol type="array" name="vendor_stoppable_fgs_system_apps" />
+  <java-symbol type="array" name="config_availableEMValueOptions" />
 
   <java-symbol type="drawable" name="default_wallpaper" />
   <java-symbol type="drawable" name="default_lock_wallpaper" />
   <java-symbol type="drawable" name="indicator_input_error" />
   <java-symbol type="drawable" name="ic_file_copy" />
+  <java-symbol type="drawable" name="reboot_safe_mode_focus_indicator" />
   <java-symbol type="drawable" name="popup_bottom_dark" />
   <java-symbol type="drawable" name="popup_bottom_bright" />
   <java-symbol type="drawable" name="popup_bottom_medium" />
@@ -1357,6 +1442,8 @@
   <java-symbol type="drawable" name="expander_open_holo_dark" />
   <java-symbol type="drawable" name="ic_audio_alarm" />
   <java-symbol type="drawable" name="ic_audio_alarm_mute" />
+  <java-symbol type="drawable" name="ic_volume_voice_chat" />
+  <java-symbol type="drawable" name="ic_volume_voice_chat_mute" />
   <java-symbol type="drawable" name="ic_audio_media" />
   <java-symbol type="drawable" name="ic_audio_media_mute" />
   <java-symbol type="drawable" name="ic_audio_notification" />
@@ -1373,11 +1460,23 @@
   <java-symbol type="drawable" name="ic_emergency" />
   <java-symbol type="drawable" name="ic_info_outline" />
   <java-symbol type="drawable" name="ic_media_stop" />
+  <java-symbol type="drawable" name="ic_mobile_phone" />
   <java-symbol type="drawable" name="ic_text_dot" />
   <java-symbol type="drawable" name="ic_print" />
   <java-symbol type="drawable" name="ic_print_error" />
   <java-symbol type="drawable" name="ic_lock" />
   <java-symbol type="drawable" name="ic_lock_open" />
+  <java-symbol type="drawable" name="ic_lock_bugreport" />
+  <java-symbol type="drawable" name="ic_lock_bugreport_round" />
+  <java-symbol type="drawable" name="ic_lock_lockdown_round" />
+  <java-symbol type="drawable" name="ic_lock_power_off" />
+  <java-symbol type="drawable" name="ic_lock_power_off_round" />
+  <java-symbol type="drawable" name="ic_logout" />
+  <java-symbol type="drawable" name="ic_logout_round" />
+  <java-symbol type="drawable" name="ic_restart" />
+  <java-symbol type="drawable" name="ic_restart_round" />
+  <java-symbol type="drawable" name="ic_screenshot" />
+  <java-symbol type="drawable" name="ic_screenshot_round" />
   <java-symbol type="drawable" name="jog_dial_arrow_long_left_green" />
   <java-symbol type="drawable" name="jog_dial_arrow_long_right_red" />
   <java-symbol type="drawable" name="jog_dial_arrow_short_left_and_right" />
@@ -1439,6 +1538,9 @@
   <java-symbol type="drawable" name="ic_corp_user_badge" />
   <java-symbol type="drawable" name="ic_corp_badge_no_background" />
   <java-symbol type="drawable" name="ic_corp_statusbar_icon" />
+  <java-symbol type="drawable" name="ic_hsu_icon_badge" />
+  <java-symbol type="drawable" name="ic_hsu_badge" />
+  <java-symbol type="drawable" name="ic_hsu_badge_no_background" />
   <java-symbol type="drawable" name="stat_sys_managed_profile_status" />
   <java-symbol type="drawable" name="ic_test_badge_experiment" />
   <java-symbol type="drawable" name="ic_test_badge_no_background" />
@@ -1507,8 +1609,11 @@
   <java-symbol type="drawable" name="ic_feedback_downrank" />
 
   <java-symbol type="drawable" name="ic_account_circle" />
+  <java-symbol type="drawable" name="ic_account_child_invert" />
+  <java-symbol type="drawable" name="material_ic_account_circle" />
   <java-symbol type="drawable" name="ic_dual_screen" />
   <java-symbol type="drawable" name="ic_thermostat" />
+  <java-symbol type="drawable" name="ic_security_privacy_notification_badge" />
   <java-symbol type="color" name="user_icon_1" />
   <java-symbol type="color" name="user_icon_2" />
   <java-symbol type="color" name="user_icon_3" />
@@ -1526,6 +1631,7 @@
   <java-symbol type="color" name="profile_badge_2_dark" />
   <java-symbol type="color" name="profile_badge_3_dark" />
   <java-symbol type="color" name="instant_app_badge" />
+  <java-symbol type="color" name="security_privacy_notification_tint_normal" />
 
   <java-symbol type="layout" name="action_bar_home" />
   <java-symbol type="layout" name="action_bar_title_item" />
@@ -1551,7 +1657,6 @@
   <java-symbol type="layout" name="search_view" />
   <java-symbol type="layout" name="select_dialog" />
   <java-symbol type="layout" name="simple_dropdown_hint" />
-  <java-symbol type="layout" name="status_bar_latest_event_content" />
   <java-symbol type="layout" name="system_user_home" />
   <java-symbol type="layout" name="text_edit_action_popup_text" />
   <java-symbol type="layout" name="text_drag_thumbnail" />
@@ -1579,10 +1684,10 @@
   <java-symbol type="layout" name="icon_menu_layout" />
   <java-symbol type="layout" name="input_method" />
   <java-symbol type="layout" name="input_method_extract_view" />
+  <java-symbol type="layout" name="input_method_switch_dialog" />
   <java-symbol type="layout" name="input_method_switch_item" />
-  <java-symbol type="layout" name="input_method_switch_item_new" />
-  <java-symbol type="layout" name="input_method_switch_dialog_new" />
-  <java-symbol type="layout" name="input_method_switch_dialog_title" />
+  <java-symbol type="layout" name="input_method_switch_item_divider" />
+  <java-symbol type="layout" name="input_method_switch_item_header" />
   <java-symbol type="layout" name="js_prompt" />
   <java-symbol type="layout" name="list_content_simple" />
   <java-symbol type="layout" name="list_menu_item_checkbox" />
@@ -1618,7 +1723,6 @@
   <java-symbol type="layout" name="zoom_container" />
   <java-symbol type="layout" name="zoom_controls" />
   <java-symbol type="layout" name="zoom_magnify" />
-  <java-symbol type="layout" name="notification_intruder_content" />
   <java-symbol type="layout" name="sms_short_code_confirmation_dialog" />
   <java-symbol type="layout" name="action_bar_up_container" />
   <java-symbol type="layout" name="app_not_authorized" />
@@ -1669,7 +1773,6 @@
   <java-symbol type="xml" name="sms_short_codes" />
   <java-symbol type="xml" name="audio_assets" />
   <java-symbol type="xml" name="global_keys" />
-  <java-symbol type="xml" name="default_zen_mode_config" />
   <java-symbol type="xml" name="sms_7bit_translation_table" />
   <java-symbol type="xml" name="color_extraction" />
 
@@ -1710,12 +1813,15 @@
   <java-symbol type="style" name="PointerIconVectorStyleFillBlue" />
   <java-symbol type="style" name="PointerIconVectorStyleFillPurple" />
   <java-symbol type="attr" name="pointerIconVectorFill" />
+  <java-symbol type="attr" name="pointerIconVectorFillInverse" />
   <java-symbol type="style" name="PointerIconVectorStyleStrokeWhite" />
   <java-symbol type="style" name="PointerIconVectorStyleStrokeBlack" />
   <java-symbol type="style" name="PointerIconVectorStyleStrokeNone" />
   <java-symbol type="attr" name="pointerIconVectorStroke" />
+  <java-symbol type="attr" name="pointerIconVectorStrokeInverse" />
   <java-symbol type="style" name="TextAppearance.DeviceDefault.Notification.Title" />
   <java-symbol type="style" name="TextAppearance.DeviceDefault.Notification.Info" />
+  <java-symbol type="style" name="TextAppearance.DeviceDefault.Notification" />
 
   <java-symbol type="attr" name="mediaRouteButtonStyle" />
   <java-symbol type="attr" name="externalRouteEnabledDrawable" />
@@ -1723,11 +1829,12 @@
   <java-symbol type="layout" name="media_route_controller_dialog" />
   <java-symbol type="layout" name="media_route_list_item" />
   <java-symbol type="id" name="media_route_list" />
+  <java-symbol type="id" name="empty_subtitle" />
   <java-symbol type="id" name="media_route_volume_layout" />
   <java-symbol type="id" name="media_route_volume_slider" />
-  <java-symbol type="id" name="media_route_control_frame" />
   <java-symbol type="id" name="media_route_extended_settings_button" />
   <java-symbol type="id" name="media_route_progress_bar" />
+  <java-symbol type="id" name="media_route_cast_to_others_button" />
   <java-symbol type="string" name="media_route_chooser_title" />
   <java-symbol type="string" name="media_route_chooser_title_for_remote_display" />
   <java-symbol type="string" name="media_route_controller_disconnect" />
@@ -1777,7 +1884,6 @@
   <java-symbol type="array" name="config_longPressVibePattern" />
   <java-symbol type="array" name="config_virtualKeyVibePattern" />
   <java-symbol type="array" name="config_doubleClickVibePattern" />
-  <java-symbol type="array" name="config_safeModeEnabledVibePattern" />
   <java-symbol type="attr" name="actionModePopupWindowStyle" />
   <java-symbol type="attr" name="dialogCustomTitleDecorLayout" />
   <java-symbol type="attr" name="dialogTitleDecorLayout" />
@@ -1790,6 +1896,7 @@
   <java-symbol type="bool" name="config_customUserSwitchUi" />
   <java-symbol type="bool" name="config_canRemoveFirstAccount" />
   <java-symbol type="string" name="config_accountTypeToKeepFirstAccount" />
+  <java-symbol type="bool" name="config_allowDockBeforeProvision" />
   <java-symbol type="bool" name="config_deskDockEnablesAccelerometer" />
   <java-symbol type="bool" name="config_disableMenuKeyInLockScreen" />
   <java-symbol type="bool" name="config_enableCarDockHomeLaunch" />
@@ -1808,8 +1915,11 @@
   <java-symbol type="integer" name="config_motionPredictionOffsetNanos" />
   <java-symbol type="bool" name="config_showNavigationBar" />
   <java-symbol type="bool" name="config_supportAutoRotation" />
+  <java-symbol type="bool" name="config_supportDreamWirelessChargingRestriction" />
   <java-symbol type="bool" name="config_allowRotationResolver" />
   <java-symbol type="bool" name="config_dockedStackDividerFreeSnapMode" />
+  <java-symbol type="bool" name="config_enableAppLaunchBlur" />
+  <java-symbol type="bool" name="config_enableBlurExpansion" />
   <java-symbol type="dimen" name="docked_stack_divider_thickness" />
   <java-symbol type="dimen" name="docked_stack_divider_insets" />
   <java-symbol type="dimen" name="docked_stack_minimize_thickness" />
@@ -1929,14 +2039,17 @@
   <java-symbol type="string" name="global_actions_airplane_mode_on_status" />
   <java-symbol type="string" name="global_actions_toggle_airplane_mode" />
   <java-symbol type="string" name="global_action_bug_report" />
+  <java-symbol type="string" name="global_action_feedback" />
   <java-symbol type="string" name="global_action_settings" />
   <java-symbol type="string" name="global_action_silent_mode_off_status" />
   <java-symbol type="string" name="global_action_silent_mode_on_status" />
   <java-symbol type="string" name="global_action_toggle_silent_mode" />
   <java-symbol type="string" name="global_action_lockdown" />
+  <java-symbol type="string" name="global_action_unrestricted_lock" />
   <java-symbol type="string" name="global_action_voice_assist" />
   <java-symbol type="string" name="global_action_assist" />
   <java-symbol type="string" name="global_action_screenshot" />
+  <java-symbol type="string" name="global_action_standby" />
   <java-symbol type="string" name="invalidPuk" />
   <java-symbol type="string" name="lockscreen_carrier_default" />
   <java-symbol type="style" name="Animation.LockScreen" />
@@ -2000,16 +2113,18 @@
   <java-symbol type="array" name="config_tether_wifi_regexs" />
   <java-symbol type="array" name="config_usbHostDenylist" />
   <java-symbol type="array" name="config_serialPorts" />
+  <java-symbol type="array" name="config_blockedUsbSerialIds" />
+  <java-symbol type="string" name="config_portAccessDialogComponent" />
   <java-symbol type="array" name="radioAttributes" />
   <java-symbol type="array" name="config_oemUsbModeOverride" />
   <java-symbol type="array" name="config_locationProviderPackageNames" />
   <java-symbol type="array" name="config_locationDriverAssistancePackageNames" />
   <java-symbol type="array" name="config_locationExtraPackageNames" />
+  <java-symbol type="string" name="config_populationDensityProviderPackageName" />
+  <java-symbol type="bool" name="config_enablePopulationDensityProviderOverlay" />
   <java-symbol type="array" name="config_testLocationProviders" />
   <java-symbol type="array" name="config_defaultNotificationVibePattern" />
-  <java-symbol type="array" name="config_defaultNotificationVibeWaveform" />
   <java-symbol type="array" name="config_notificationFallbackVibePattern" />
-  <java-symbol type="array" name="config_notificationFallbackVibeWaveform" />
   <java-symbol type="bool" name="config_enableServerNotificationEffectsForAutomotive" />
   <java-symbol type="bool" name="config_useAttentionLight" />
   <java-symbol type="bool" name="config_enableNotificationAccessibilityEvents" />
@@ -2027,32 +2142,37 @@
   <java-symbol type="bool" name="config_enableActivityRecognitionHardwareOverlay" />
   <java-symbol type="bool" name="config_defaultAdasGnssLocationEnabled" />
   <java-symbol type="bool" name="config_enableFusedLocationOverlay" />
+  <java-symbol type="bool" name="config_fullscreenRequestSupported" />
+  <java-symbol type="bool" name="config_enableGnssLocationOverlay" />
+  <java-symbol type="bool" name="config_fusedLocationOverlayUnstableFallback" />
+  <java-symbol type="bool" name="config_gnssLocationOverlayUnstableFallback" />
   <java-symbol type="bool" name="config_useGnssHardwareProvider" />
   <java-symbol type="bool" name="config_enableGeocoderOverlay" />
   <java-symbol type="bool" name="config_enableGeofenceOverlay" />
+  <java-symbol type="bool" name="config_enableGnssAssistanceOverlay" />
   <java-symbol type="bool" name="config_enableNetworkLocationOverlay" />
   <java-symbol type="bool" name="config_sf_limitedAlpha" />
   <java-symbol type="bool" name="config_unplugTurnsOnScreen" />
   <java-symbol type="bool" name="config_usbChargingMessage" />
   <java-symbol type="bool" name="config_skipScreenOnBrightnessRamp" />
+  <java-symbol type="bool" name="config_skipScreenOffTransition" />
   <java-symbol type="bool" name="config_allowAutoBrightnessWhileDozing" />
   <java-symbol type="bool" name="config_allowTheaterModeWakeFromUnplug" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromGesture" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromCameraLens" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromPowerKey" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromKey" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromMotion" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromMotionWhenNotDreaming" />
-  <java-symbol type="bool" name="config_allowTheaterModeWakeFromLidSwitch" />
   <java-symbol type="bool" name="config_allowTheaterModeWakeFromDock" />
   <java-symbol type="bool" name="config_allowTheaterModeWakeFromWindowLayout" />
   <java-symbol type="bool" name="config_keepDreamingWhenUnplugging" />
+  <java-symbol type="bool" name="config_alwaysAllowDreamRotation" />
+  <java-symbol type="bool" name="config_glanceableHubEnabled" />
+  <java-symbol type="bool" name="config_glanceableHubEnabledByDefault" />
+  <java-symbol type="integer" name="config_whenToStartHubModeDefault" />
+  <java-symbol type="bool" name="config_onlyShowGlanceableHubWhenWirelessChargingDefault" />
+  <java-symbol type="bool" name="config_lowLightDisplayBehaviorEnabledDefault" />
+  <java-symbol type="integer" name="config_lowLightDisplayBehaviorDefault" />
   <java-symbol type="integer" name="config_keyguardDrawnTimeout" />
-  <java-symbol type="bool" name="config_goToSleepOnButtonPressTheaterMode" />
+  <java-symbol type="integer" name="config_keyguardDrawnTimeoutOnBoot" />
   <java-symbol type="bool" name="config_supportLongPressPowerWhenNonInteractive" />
   <java-symbol type="bool" name="config_supportShortPressPowerWhenDefaultDisplayOn" />
   <java-symbol type="bool" name="config_wimaxEnabled" />
-  <java-symbol type="bool" name="show_ongoing_ime_switcher" />
   <java-symbol type="color" name="config_defaultNotificationColor" />
   <java-symbol type="color" name="decor_view_status_guard" />
   <java-symbol type="color" name="decor_view_status_guard_light" />
@@ -2091,6 +2211,7 @@
   <java-symbol type="integer" name="config_autoBrightnessDarkeningLightDebounce"/>
   <java-symbol type="integer" name="config_autoBrightnessInitialLightSensorRate"/>
   <java-symbol type="integer" name="config_autoBrightnessLightSensorRate"/>
+  <java-symbol type="integer" name="config_keyboardBacklightTimeoutMs" />
   <java-symbol type="integer" name="config_carDockKeepsScreenOn" />
   <java-symbol type="integer" name="config_criticalBatteryWarningLevel" />
   <java-symbol type="integer" name="config_datause_notification_type" />
@@ -2130,13 +2251,19 @@
   <java-symbol type="integer" name="config_vibratorControlServiceDumpSizeLimit" />
   <java-symbol type="integer" name="config_vibratorControlServiceDumpAggregationTimeMillisLimit" />
   <java-symbol type="integer" name="config_defaultVibrationAmplitude" />
+  <java-symbol type="array" name="config_vibrationIntensityScaleFactors" />
+  <java-symbol type="array" name="config_keyboardVibrationIntensityScaleFactors" />
+  <java-symbol type="array" name="config_externalVibrationIntensityScaleFactors" />
   <java-symbol type="dimen" name="config_hapticChannelMaxVibrationAmplitude" />
   <java-symbol type="dimen" name="config_keyboardHapticFeedbackFixedAmplitude" />
   <java-symbol type="bool" name="config_keyboardVibrationSettingsSupported" />
+  <java-symbol type="bool" name="config_keyboardVibrationSettingsIntensitySupported" />
   <java-symbol type="bool" name="config_ringtoneVibrationSettingsSupported" />
-  <java-symbol type="integer" name="config_vibrationWaveformRampStepDuration" />
+  <java-symbol type="array" name="config_ringtoneVibrationPatternToMetricIdMapping" />
+  <java-symbol type="array" name="config_notificationVibrationPatternToMetricIdMapping" />
   <java-symbol type="bool" name="config_ignoreVibrationsOnWirelessCharger" />
   <java-symbol type="integer" name="config_vibrationWaveformRampDownDuration" />
+  <java-symbol type="integer" name="config_vibrationPipelineMaxDuration" />
   <java-symbol type="integer" name="config_radioScanningTimeout" />
   <java-symbol type="integer" name="config_requestVibrationParamsTimeout" />
   <java-symbol type="array" name="config_requestVibrationParamsForUsages" />
@@ -2200,6 +2327,7 @@
   <java-symbol type="string" name="car_mode_disable_notification_message" />
   <java-symbol type="string" name="car_mode_disable_notification_title" />
   <java-symbol type="string" name="chooser_wallpaper" />
+  <java-symbol type="string" name="config_preferredSystemImageEditor" />
   <java-symbol type="string" name="config_systemImageEditor" />
   <java-symbol type="string" name="config_datause_iface" />
   <java-symbol type="string" name="config_activityRecognitionHardwarePackageName" />
@@ -2209,6 +2337,7 @@
   <java-symbol type="string" name="config_gnssLocationProviderPackageName" />
   <java-symbol type="string" name="config_geocoderProviderPackageName" />
   <java-symbol type="string" name="config_geofenceProviderPackageName" />
+  <java-symbol type="string" name="config_gnssAssistanceProviderPackageName" />
   <java-symbol type="string" name="config_networkLocationProviderPackageName" />
   <java-symbol type="string" name="config_wimaxManagerClassname" />
   <java-symbol type="string" name="config_wimaxNativeLibLocation" />
@@ -2243,11 +2372,16 @@
   <java-symbol type="string" name="factorytest_no_action" />
   <java-symbol type="string" name="factorytest_not_system" />
   <java-symbol type="string" name="factorytest_reboot" />
-  <java-symbol type="string" name="hardware" />
   <java-symbol type="string" name="heavy_weight_notification" />
   <java-symbol type="string" name="heavy_weight_notification_detail" />
   <java-symbol type="string" name="image_wallpaper_component" />
+  <java-symbol type="string" name="fallback_wallpaper_component" />
+  <java-symbol type="bool" name="config_isLiveWallpaperSupportedInDesktopExperience" />
+  <java-symbol type="bool" name="config_optimizeDefaultWallpaper" />
+  <java-symbol type="integer" name="config_maxNumOptimizedDefaultWallpapers" />
   <java-symbol type="string" name="input_method_binding_label" />
+  <java-symbol type="string" name="input_method_language_settings" />
+  <java-symbol type="string" name="input_method_switcher_settings_button" />
   <java-symbol type="string" name="input_method_ime_switch_long_click_action_desc" />
   <java-symbol type="string" name="launch_warning_original" />
   <java-symbol type="string" name="launch_warning_replace" />
@@ -2291,6 +2425,14 @@
   <java-symbol type="string" name="usb_contaminant_detected_message" />
   <java-symbol type="string" name="usb_contaminant_not_detected_title" />
   <java-symbol type="string" name="usb_contaminant_not_detected_message" />
+  <java-symbol type="string" name="usb_authorization_notify_on_screenlock_title" />
+  <java-symbol type="string" name="usb_authorization_notify_on_screenlock_message" />
+  <java-symbol type="string" name="usb_authorization_notify_on_screenlock_message_multiple" />
+  <java-symbol type="string" name="usb_authorization_notify_finish_logging_in_title" />
+  <java-symbol type="string" name="usb_authorization_notify_finish_logging_in_message" />
+  <java-symbol type="string" name="usb_authorization_notify_finish_logging_in_title_multiple" />
+  <java-symbol type="string" name="usb_authorization_notify_finish_logging_in_message_multiple" />
+  <java-symbol type="string" name="notification_channel_usb_authorization" />
   <java-symbol type="string" name="config_UsbDeviceConnectionHandling_component" />
   <java-symbol type="string" name="vpn_text" />
   <java-symbol type="string" name="vpn_text_long" />
@@ -2307,16 +2449,20 @@
   <java-symbol type="style" name="Theme.Toast" />
   <java-symbol type="xml" name="storage_list" />
   <java-symbol type="bool" name="config_dreamsSupported" />
+  <java-symbol type="bool" name="config_dreamSwitcherEnabled" />
   <java-symbol type="bool" name="config_dreamsEnabledByDefault" />
   <java-symbol type="bool" name="config_dreamsEnabledOnBattery" />
+  <java-symbol type="bool" name="config_dreamsShowWhenToDreamSetting" />
   <java-symbol type="bool" name="config_dreamsActivatedOnDockByDefault" />
   <java-symbol type="bool" name="config_dreamsActivatedOnSleepByDefault" />
+  <java-symbol type="bool" name="config_dreamsActivatedOnPosturedByDefault" />
   <java-symbol type="integer" name="config_dreamsBatteryLevelMinimumWhenPowered" />
   <java-symbol type="integer" name="config_dreamsBatteryLevelMinimumWhenNotPowered" />
   <java-symbol type="integer" name="config_dreamsBatteryLevelDrainCutoff" />
   <java-symbol type="string" name="config_dreamsDefaultComponent" />
   <java-symbol type="bool" name="config_dreamsDisabledByAmbientModeSuppressionConfig" />
   <java-symbol type="bool" name="config_dreamsOnlyEnabledForDockUser" />
+  <java-symbol type="bool" name="config_onlyDreamWhenWirelessChargingDefault" />
   <java-symbol type="integer" name="config_dreamOpenAnimationDuration" />
   <java-symbol type="integer" name="config_dreamCloseAnimationDuration" />
   <java-symbol type="array" name="config_supportedDreamComplications" />
@@ -2359,10 +2505,15 @@
   <java-symbol type="string" name="config_secondaryLocationTimeZoneProviderPackageName" />
   <java-symbol type="bool" name="config_enableTelephonyTimeZoneDetection" />
   <java-symbol type="bool" name="config_supportTelephonyTimeZoneFallback" />
+  <java-symbol type="bool" name="config_enableTimeZoneNotificationsSupported" />
+  <java-symbol type="bool" name="config_enableTimeZoneNotificationsTrackingSupported" />
+  <java-symbol type="bool" name="config_enableTimeZoneManualChangeTrackingSupported" />
+  <java-symbol type="bool" name="config_enableTimeZoneOffsetChangeNotificationsSupported" />
   <java-symbol type="bool" name="config_autoResetAirplaneMode" />
   <java-symbol type="string" name="config_notificationAccessConfirmationActivity" />
   <java-symbol type="bool" name="config_preventImeStartupUnlessTextEditor" />
   <java-symbol type="array" name="config_nonPreemptibleInputMethods" />
+  <java-symbol type="array" name="config_preventImeStartupBypassedApps" />
   <java-symbol type="bool" name="config_enhancedConfirmationModeEnabled" />
   <java-symbol type="bool" name="config_persistBrightnessNitsForDefaultDisplay" />
   <java-symbol type="bool" name="config_isPreApprovalRequestAvailable" />
@@ -2378,19 +2529,28 @@
   <java-symbol type="bool" name="config_notificationReviewPermissions" />
 
   <java-symbol type="layout" name="notification_material_action" />
-  <java-symbol type="layout" name="notification_material_action_list" />
   <java-symbol type="layout" name="notification_material_action_tombstone" />
-  <java-symbol type="layout" name="notification_template_material_base" />
-  <java-symbol type="layout" name="notification_template_material_heads_up_base" />
-  <java-symbol type="layout" name="notification_template_material_compact_heads_up_base" />
-  <java-symbol type="layout" name="notification_template_material_messaging_compact_heads_up" />
-  <java-symbol type="layout" name="notification_template_material_big_base" />
-  <java-symbol type="layout" name="notification_template_material_big_picture" />
-  <java-symbol type="layout" name="notification_template_material_inbox" />
-  <java-symbol type="layout" name="notification_template_material_media" />
-  <java-symbol type="layout" name="notification_template_material_big_media" />
-  <java-symbol type="layout" name="notification_template_material_big_text" />
-  <java-symbol type="layout" name="notification_template_header" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_base" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_metric" />
+  <java-symbol type="layout" name="notification_2025_template_heads_up_metric" />
+  <java-symbol type="layout" name="notification_2025_template_compact_heads_up_metric" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_metric" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_single_metric" />
+  <java-symbol type="layout" name="notification_2025_template_promoted_single_metric" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_base" />
+  <java-symbol type="layout" name="notification_2025_template_heads_up_base" />
+  <java-symbol type="layout" name="notification_2025_template_compact_heads_up_base" />
+  <java-symbol type="layout" name="notification_2025_template_compact_heads_up_messaging" />
+  <java-symbol type="layout" name="notification_2025_template_header" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_messaging" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_media" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_big_picture" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_inbox" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_media" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_big_text" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_messaging" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_progress" />
+  <java-symbol type="layout" name="notification_2025_template_promoted_progress" />
   <java-symbol type="layout" name="notification_material_media_action" />
   <java-symbol type="color" name="notification_progress_background_color" />
   <java-symbol type="id" name="media_actions" />
@@ -2407,7 +2567,6 @@
   <java-symbol type="anim" name="lock_screen_behind_enter_wallpaper" />
   <java-symbol type="anim" name="lock_screen_behind_enter_fade_in" />
   <java-symbol type="anim" name="lock_screen_behind_enter_subtle" />
-  <java-symbol type="anim" name="lock_screen_wallpaper_exit" />
   <java-symbol type="anim" name="launch_task_behind_source" />
   <java-symbol type="anim" name="wallpaper_open_exit" />
 
@@ -2558,9 +2717,9 @@
 
   <!-- Gestural Nav buttons within InputMethodService -->
   <java-symbol type="dimen" name="input_method_nav_key_button_ripple_max_width" />
+  <java-symbol type="dimen" name="input_method_navigation_bar_height" />
   <java-symbol type="drawable" name="ic_ime_nav_back" />
   <java-symbol type="drawable" name="ic_ime_switcher" />
-  <java-symbol type="drawable" name="ic_ime_switcher_new" />
   <java-symbol type="id" name="input_method_nav_back" />
   <java-symbol type="id" name="input_method_nav_buttons" />
   <java-symbol type="id" name="input_method_nav_center_group" />
@@ -2580,6 +2739,7 @@
   <java-symbol type="string" name="websearch" />
   <java-symbol type="drawable" name="ic_media_video_poster" />
   <java-symbol type="xml" name="config_webview_packages" />
+  <java-symbol type="string" name="config_webViewSelectionActionMenuClientPackage"/>
 
   <!-- From SubtitleView -->
   <java-symbol type="dimen" name="subtitle_corner_radius" />
@@ -2646,11 +2806,14 @@
   <java-symbol type="string" name="zen_mode_default_weekends_name" />
   <java-symbol type="string" name="zen_mode_default_events_name" />
   <java-symbol type="string" name="zen_mode_default_every_night_name" />
+  <java-symbol type="string" name="zen_mode_implicit_name" />
   <java-symbol type="string" name="zen_mode_implicit_trigger_description" />
   <java-symbol type="string" name="zen_mode_implicit_activated" />
   <java-symbol type="string" name="zen_mode_implicit_deactivated" />
   <java-symbol type="string" name="zen_mode_trigger_summary_divider_text" />
   <java-symbol type="string" name="zen_mode_trigger_summary_range_symbol_combination" />
+  <java-symbol type="string" name="zen_mode_trigger_summary_range_words" />
+  <java-symbol type="string" name="zen_mode_trigger_summary_combined" />
   <java-symbol type="string" name="zen_mode_trigger_event_calendar_any" />
 
   <java-symbol type="string" name="display_rotation_camera_compat_toast_after_rotation" />
@@ -2658,6 +2821,9 @@
   <java-symbol type="array" name="config_system_condition_providers" />
   <java-symbol type="string" name="muted_by" />
   <java-symbol type="string" name="zen_mode_alarm" />
+
+  <!-- For default state of operator name in status bar -->
+  <java-symbol type="integer" name="config_showOperatorNameDefault"/>
 
   <java-symbol type="string" name="select_day" />
   <java-symbol type="string" name="select_year" />
@@ -2689,6 +2855,7 @@
   <java-symbol type="string" name="biometric_dialog_default_title" />
   <java-symbol type="string" name="biometric_dialog_default_subtitle" />
   <java-symbol type="string" name="biometric_or_screen_lock_dialog_default_subtitle" />
+  <java-symbol type="string" name="biometric_dialog_secondary_display_toast" />
   <java-symbol type="string" name="biometric_error_hw_unavailable" />
   <java-symbol type="string" name="biometric_error_user_canceled" />
   <java-symbol type="string" name="biometric_not_recognized" />
@@ -2964,6 +3131,7 @@
 
   <java-symbol type="integer" name="config_defaultNightMode" />
 
+  <java-symbol type="integer" name="config_jobSchedulerBackgroundJobsDelay" />
   <java-symbol type="integer" name="config_jobSchedulerInactivityIdleThreshold" />
   <java-symbol type="integer" name="config_jobSchedulerInactivityIdleThresholdOnStablePower" />
   <java-symbol type="integer" name="config_jobSchedulerIdleWindowSlop" />
@@ -3088,9 +3256,9 @@
   <java-symbol type="color" name="chooser_row_divider" />
   <java-symbol type="layout" name="chooser_row_direct_share" />
   <java-symbol type="bool" name="config_supportDoubleTapWake" />
+  <java-symbol type="bool" name="config_supportDoubleTapSleep" />
   <java-symbol type="drawable" name="ic_perm_device_info" />
   <java-symbol type="string" name="config_radio_access_family" />
-  <java-symbol type="string" name="notification_inbox_ellipsis" />
   <java-symbol type="bool" name="config_mainBuiltInDisplayIsRound" />
 
   <java-symbol type="id" name="actions_container" />
@@ -3128,9 +3296,11 @@
   <!-- Gesture -->
   <java-symbol type="integer" name="config_cameraLaunchGestureSensorType" />
   <java-symbol type="string" name="config_cameraLaunchGestureSensorStringType" />
-  <java-symbol type="bool" name="config_cameraDoubleTapPowerGestureEnabled" />
   <java-symbol type="integer" name="config_cameraLiftTriggerSensorType" />
   <java-symbol type="string" name="config_cameraLiftTriggerSensorStringType" />
+  <java-symbol type="bool" name="config_cameraDoubleTapPowerGestureEnabled" />
+  <java-symbol type="integer" name="config_doubleTapPowerGestureMode" />
+  <java-symbol type="integer" name="config_doubleTapPowerGestureMultiTargetDefaultAction" />
   <java-symbol type="bool" name="config_emergencyGestureEnabled" />
   <java-symbol type="bool" name="config_defaultEmergencyGestureEnabled" />
   <java-symbol type="bool" name="config_defaultEmergencyGestureSoundEnabled" />
@@ -3178,7 +3348,6 @@
 
   <java-symbol type="string" name="notification_hidden_text" />
   <java-symbol type="id" name="app_name_text" />
-  <java-symbol type="id" name="app_name_divider" />
   <java-symbol type="id" name="header_text" />
   <java-symbol type="id" name="header_text_secondary" />
   <java-symbol type="id" name="expand_button" />
@@ -3186,6 +3355,7 @@
   <java-symbol type="id" name="expand_button_pill_colorized_layer" />
   <java-symbol type="id" name="expand_button_number" />
   <java-symbol type="id" name="expand_button_icon" />
+  <java-symbol type="id" name="close_button_pill_colorized_layer" />
   <java-symbol type="id" name="alternate_expand_target" />
   <java-symbol type="id" name="notification_header" />
   <java-symbol type="id" name="notification_top_line" />
@@ -3193,6 +3363,8 @@
   <java-symbol type="id" name="header_text_divider" />
   <java-symbol type="id" name="header_text_secondary_divider" />
   <java-symbol type="drawable" name="ic_expand_notification" />
+  <java-symbol type="drawable" name="ic_notification_2025_collapse" />
+  <java-symbol type="drawable" name="ic_notification_2025_expand" />
   <java-symbol type="drawable" name="ic_collapse_notification" />
   <java-symbol type="drawable" name="notification_close_button_icon" />
   <java-symbol type="drawable" name="ic_expand_bundle" />
@@ -3200,19 +3372,25 @@
   <java-symbol type="drawable" name="ic_notification_summary_auto" />
   <java-symbol type="dimen" name="notification_header_shrink_min_width" />
   <java-symbol type="dimen" name="notification_header_shrink_hide_width" />
-  <java-symbol type="dimen" name="notification_content_margin_start" />
-  <java-symbol type="dimen" name="notification_content_margin_end" />
-  <java-symbol type="dimen" name="notification_heading_margin_end" />
-  <java-symbol type="dimen" name="notification_content_margin_top" />
-  <java-symbol type="dimen" name="notification_content_margin" />
+  <java-symbol type="dimen" name="notification_2025_margin" />
+  <java-symbol type="dimen" name="notification_2025_content_margin_end" />
+  <java-symbol type="dimen" name="notification_2025_content_margin_top" />
+  <java-symbol type="dimen" name="notification_2025_content_margin_start" />
+  <java-symbol type="dimen" name="notification_2025_content_margin_start_summarization" />
+  <java-symbol type="dimen" name="notification_text_message_start_padding_summarization" />
+  <java-symbol type="dimen" name="notification_text_message_start_padding" />
+  <java-symbol type="dimen" name="notification_2025_expand_button_horizontal_icon_padding" />
+  <java-symbol type="dimen" name="notification_2025_expand_button_reduced_end_padding" />
+  <java-symbol type="dimen" name="notification_2025_expand_button_right_icon_spacing" />
+  <java-symbol type="dimen" name="notification_2025_right_icon_margin_end" />
+  <java-symbol type="dimen" name="notification_2025_extra_space_for_expander" />
+  <java-symbol type="dimen" name="notification_2025_action_list_margin_bottom" />
+  <java-symbol type="dimen" name="notification_2025_smart_reply_container_margin" />
+  <java-symbol type="dimen" name="notification_progress_margin_horizontal" />
   <java-symbol type="dimen" name="notification_header_background_height" />
   <java-symbol type="dimen" name="notification_header_touchable_height" />
-  <java-symbol type="dimen" name="notification_header_expand_icon_size" />
-  <java-symbol type="dimen" name="notification_header_icon_size" />
   <java-symbol type="dimen" name="notification_header_app_name_margin_start" />
   <java-symbol type="dimen" name="notification_header_separating_margin" />
-  <java-symbol type="dimen" name="notification_headerless_margin_oneline" />
-  <java-symbol type="dimen" name="notification_headerless_margin_twoline" />
   <java-symbol type="string" name="default_notification_channel_label" />
   <java-symbol type="string" name="importance_from_user" />
   <java-symbol type="string" name="importance_from_person" />
@@ -3220,6 +3398,9 @@
   <java-symbol type="layout" name="work_widget_mask_view" />
   <java-symbol type="id" name="work_widget_app_icon" />
   <java-symbol type="id" name="work_widget_badge_icon" />
+
+  <java-symbol type="layout" name="disabled_widget_mask_view" />
+  <java-symbol type="id" name="inner_frameLayout" />
 
   <java-symbol type="id" name="aerr_report" />
   <java-symbol type="id" name="aerr_restart" />
@@ -3258,6 +3439,7 @@
   <java-symbol type="string" name="status_bar_no_calling" />
   <java-symbol type="string" name="status_bar_call_strength" />
   <java-symbol type="string" name="status_bar_mobile" />
+  <java-symbol type="string" name="status_bar_stacked_mobile" />
   <java-symbol type="string" name="status_bar_ethernet" />
   <java-symbol type="string" name="status_bar_vpn" />
   <java-symbol type="string" name="status_bar_microphone" />
@@ -3289,6 +3471,20 @@
   <java-symbol type="string" name="language_selection_title" />
   <java-symbol type="string" name="search_language_hint" />
 
+  <!-- Strings for page size app compat dialog -->
+  <java-symbol type="string" name="page_size_compat_apk_warning" />
+  <java-symbol type="string" name="page_size_compat_elf_warning" />
+  <java-symbol type="string" name="page_size_compat_apk_and_elf_warning" />
+  <java-symbol type="string" name="page_size_compat_apk_warning_4kb" />
+  <java-symbol type="string" name="page_size_compat_elf_warning_4kb" />
+  <java-symbol type="string" name="page_size_compat_apk_and_elf_warning_4kb" />
+  <java-symbol type="string" name="page_size_compat_never_show" />
+  <java-symbol type="string" name="page_size_compat_elf_not_aligned" />
+  <java-symbol type="string" name="page_size_compat_apk_not_aligned" />
+  <java-symbol type="string" name="page_size_compat_apk_and_elf_not_aligned" />
+  <java-symbol type="string" name="page_size_compat_unknown" />
+  <java-symbol type="string" name="page_size_compat_title" />
+
   <!--  Work profile unlaunchable app alert dialog-->
   <java-symbol type="style" name="AlertDialogWithEmergencyButton"/>
   <java-symbol type="string" name="work_mode_emergency_call_button" />
@@ -3302,6 +3498,9 @@
   <java-symbol type="string" name="private_space_set_up_screen_lock_message" />
   <!-- Message shown in the dialog prompting the user to set up a screen lock to delete private space from Reset Options [CHAR LIMIT=120] -->
   <java-symbol type="string" name="private_space_set_up_screen_lock_for_reset" />
+
+  <!-- Allowlist of private space apps to receive ACTION_(LOCKED_)BOOT_COMPLETED intents immediately -->
+  <java-symbol type="array" name="config_privateSpaceBootCompletedImmediateReceivers" />
 
   <java-symbol type="string" name="deprecated_target_sdk_message" />
   <java-symbol type="string" name="deprecated_target_sdk_app_store" />
@@ -3317,8 +3516,6 @@
   <java-symbol type="bool" name="config_strongAuthRequiredOnBoot" />
 
   <java-symbol type="layout" name="app_anr_dialog" />
-  <java-symbol type="layout" name="notification_template_material_messaging" />
-  <java-symbol type="layout" name="notification_template_material_big_messaging" />
 
   <java-symbol type="id" name="aerr_wait" />
 
@@ -3330,6 +3527,9 @@
   <java-symbol type="string" name="duration_hours_shortest_future" />
   <java-symbol type="string" name="duration_days_shortest_future" />
   <java-symbol type="string" name="duration_years_shortest_future" />
+
+  <java-symbol type="string" name="duration_minutes_medium" />
+  <java-symbol type="string" name="duration_hours_medium" />
 
   <java-symbol type="string" name="duration_minutes_relative" />
   <java-symbol type="string" name="duration_hours_relative" />
@@ -3372,9 +3572,9 @@
   <java-symbol type="string" name="negative_duration" />
 
   <java-symbol type="dimen" name="notification_messaging_spacing" />
-  <java-symbol type="dimen" name="notification_messaging_spacing_conversation_group" />
 
   <java-symbol type="dimen" name="notification_text_margin_top" />
+  <java-symbol type="dimen" name="notification_2025_text_margin_top" />
   <java-symbol type="dimen" name="notification_inbox_item_top_padding" />
 
   <!-- WallpaperManager config -->
@@ -3408,7 +3608,7 @@
   <java-symbol type="dimen" name="input_extract_action_button_width" />
   <java-symbol type="dimen" name="input_extract_action_button_height" />
 
-  <java-symbol type="dimen" name="notification_action_list_height" />
+  <java-symbol type="dimen" name="notification_2025_action_list_height" />
   <java-symbol type="dimen" name="notification_action_emphasized_height" />
 
   <!-- TV Remote Service package -->
@@ -3417,9 +3617,17 @@
   <!-- Notifications: MessagingStyle -->
   <java-symbol type="string" name="notification_messaging_title_template" />
 
+  <!-- Notifications: MetricStyle -->
+  <java-symbol type="string" name="notification_metric_label_unit" />
+  <java-symbol type="string" name="notification_metric_label_unit_separator" />
+  <java-symbol type="string" name="notification_metric_label_separator" />
+  <java-symbol type="string" name="notification_history_metric_subtext" />
+  <java-symbol type="string" name="notification_metric_running_timer" />
+  <java-symbol type="string" name="notification_metric_running_stopwatch" />
+
   <!-- Notifications: CallStyle -->
-  <java-symbol type="layout" name="notification_template_material_call" />
-  <java-symbol type="layout" name="notification_template_material_big_call" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_call" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_call" />
   <java-symbol type="string" name="call_notification_answer_action" />
   <java-symbol type="string" name="call_notification_answer_video_action" />
   <java-symbol type="string" name="call_notification_decline_action" />
@@ -3429,7 +3637,6 @@
   <java-symbol type="string" name="call_notification_screening_text" />
   <java-symbol type="color" name="call_notification_decline_color"/>
   <java-symbol type="color" name="call_notification_answer_color"/>
-  <java-symbol type="dimen" name="call_notification_collapsible_indent"/>
   <java-symbol type="dimen" name="call_notification_system_action_min_width"/>
   <java-symbol type="drawable" name="ic_call_answer" />
   <java-symbol type="drawable" name="ic_call_answer_video" />
@@ -3444,8 +3651,7 @@
 
   <java-symbol type="bool" name="config_supportPreRebootSecurityLogs" />
 
-  <java-symbol type="id" name="notification_action_list_margin_target" />
-  <java-symbol type="dimen" name="notification_actions_padding_start"/>
+  <java-symbol type="dimen" name="notification_2025_actions_margin_start"/>
   <java-symbol type="dimen" name="notification_actions_collapsed_priority_width"/>
   <!--prefer to use disabled content and surface alpha values for disabled actions-->
   <java-symbol type="dimen" name="notification_action_disabled_alpha" />
@@ -3465,8 +3671,11 @@
   <java-symbol type="array" name="config_defaultPinnerServiceFiles" />
   <java-symbol type="bool" name="config_pinnerCameraApp" />
   <java-symbol type="integer" name="config_pinnerHomePinBytes" />
+  <java-symbol type="integer" name="config_pinnerCameraPinBytes" />
+  <java-symbol type="integer" name="config_pinnerAssistantPinBytes" />
   <java-symbol type="bool" name="config_pinnerAssistantApp" />
   <java-symbol type="integer" name="config_pinnerWebviewPinBytes" />
+  <java-symbol type="integer" name="config_pinnerMaxPinnedMemoryPercentage" />
 
   <java-symbol type="string" name="config_doubleTouchGestureEnableFile" />
 
@@ -3476,6 +3685,68 @@
   <java-symbol type="string" name="app_suspended_more_details" />
   <java-symbol type="string" name="app_suspended_unsuspend_message" />
   <java-symbol type="string" name="app_suspended_default_message" />
+
+  <!-- App Lock -->
+  <java-symbol type="dimen" name="app_lock_permission_review_app_list_expanded_height" />
+
+  <java-symbol type="drawable" name="app_lock_scrollbar_handle" />
+
+  <java-symbol type="id" name="app_lock_activity_layout" />
+  <java-symbol type="id" name="app_lock_add_screen_lock_bottom_sheet_divider" />
+  <java-symbol type="id" name="app_lock_add_screen_lock_scroll_view" />
+  <java-symbol type="id" name="app_lock_dialog_add_screen_lock_button" />
+  <java-symbol type="id" name="app_lock_dialog_cancel_button" />
+  <java-symbol type="id" name="app_lock_dialog_message" />
+  <java-symbol type="id" name="app_lock_dialog_title" />
+  <java-symbol type="id" name="app_lock_edu_bottom_sheet_divider" />
+  <java-symbol type="id" name="app_lock_edu_dialog" />
+  <java-symbol type="id" name="app_lock_edu_dialog_btn_cancel" />
+  <java-symbol type="id" name="app_lock_edu_dialog_btn_lock_app" />
+  <java-symbol type="id" name="app_lock_edu_dialog_desc" />
+  <java-symbol type="id" name="app_lock_edu_dialog_info_ai_text" />
+  <java-symbol type="id" name="app_lock_edu_dialog_title" />
+  <java-symbol type="id" name="app_lock_edu_layout" />
+  <java-symbol type="id" name="app_lock_edu_scrollview" />
+  <java-symbol type="id" name="app_lock_permission_review_app_list_recycler_view" />
+  <java-symbol type="id" name="app_lock_permission_review_btn_cancel" />
+  <java-symbol type="id" name="app_lock_permission_review_btn_continue" />
+  <java-symbol type="id" name="app_lock_permission_review_btn_view_all" />
+  <java-symbol type="id" name="app_lock_permission_review_bottom_sheet_divider" />
+  <java-symbol type="id" name="app_lock_permission_review_dialog_subtitle" />
+  <java-symbol type="id" name="app_lock_permission_review_dialog_title" />
+  <java-symbol type="id" name="app_lock_permission_review_list_app_icon" />
+  <java-symbol type="id" name="app_lock_permission_review_list_app_name" />
+  <java-symbol type="id" name="locked_app_activity_external_display_message_id" />
+
+  <java-symbol type="layout" name="app_lock_add_screen_lock_dialog" />
+  <java-symbol type="layout" name="app_lock_edu_activity" />
+  <java-symbol type="layout" name="app_lock_permission_app_item" />
+  <java-symbol type="layout" name="app_lock_permission_review_sheet" />
+  <java-symbol type="layout" name="locked_app_activity_layout" />
+
+  <java-symbol type="string" name="app_lock_add_screen_lock_button_text" />
+  <java-symbol type="string" name="app_lock_add_screen_lock_message" />
+  <java-symbol type="string" name="app_lock_add_screen_lock_title" />
+  <java-symbol type="string" name="app_lock_edu_dialog_biometric_description_has_face" />
+  <java-symbol type="string" name="app_lock_edu_dialog_biometric_description_has_fingerprint" />
+  <java-symbol type="string" name="app_lock_edu_dialog_biometric_description_has_fingerprint_and_face" />
+  <java-symbol type="string" name="app_lock_edu_dialog_description_template" />
+  <java-symbol type="string" name="app_lock_edu_dialog_description_template_no_biometrics" />
+  <java-symbol type="string" name="app_lock_edu_dialog_enable_app_lock_title" />
+  <java-symbol type="string" name="app_lock_edu_dialog_info_ai_disclaimer" />
+  <java-symbol type="string" name="app_lock_edu_dialog_lockscreen_password_name" />
+  <java-symbol type="string" name="app_lock_edu_dialog_lockscreen_pattern_name" />
+  <java-symbol type="string" name="app_lock_edu_dialog_lockscreen_pin_name" />
+  <java-symbol type="string" name="app_lock_permission_review_dialog_subtitle_files" />
+  <java-symbol type="string" name="app_lock_permission_review_dialog_subtitle_photos" />
+  <java-symbol type="string" name="app_lock_permission_review_dialog_title_files" />
+  <java-symbol type="string" name="app_lock_permission_review_dialog_title_photos" />
+  <java-symbol type="string" name="disable_app_lock_biometric_prompt_subtitle" />
+  <java-symbol type="string" name="disable_app_lock_success_toast_message" />
+  <java-symbol type="string" name="enable_app_lock_biometric_prompt_subtitle" />
+  <java-symbol type="string" name="enable_app_lock_failure_toast_message" />
+  <java-symbol type="string" name="enable_app_lock_success_toast_message" />
+  <java-symbol type="string" name="locked_app_biometric_prompt_description" />
 
   <java-symbol type="string" name="app_blocked_title" />
   <java-symbol type="string" name="app_blocked_message" />
@@ -3518,6 +3789,10 @@
   <java-symbol type="string" name="config_networkOverLimitComponent" />
   <java-symbol type="string" name="config_dataUsageSummaryComponent" />
 
+  <!-- Text added to the keyguard message rotation hinting the user on how to go to the bouncer -->
+  <java-symbol type="string" name="lockscreen_click_to_unlock_hint" />
+  <java-symbol type="string" name="lockscreen_enter_to_unlock_hint" />
+  <java-symbol type="string" name="lockscreen_key_to_unlock_hint" />
   <java-symbol type="string" name="lockscreen_storage_locked" />
 
   <java-symbol type="string" name="global_action_emergency" />
@@ -3618,11 +3893,13 @@
   <java-symbol type="drawable" name="ic_screenshot" />
   <java-symbol type="drawable" name="ic_faster_emergency" />
   <java-symbol type="drawable" name="ic_media_seamless" />
+  <java-symbol type="drawable" name="ic_standby" />
   <java-symbol type="drawable" name="emergency_icon" />
 
   <java-symbol type="array" name="config_convert_to_emergency_number_map" />
 
   <java-symbol type="array" name="config_priorityOnlyDndExemptPackages" />
+  <java-symbol type="array" name="config_listenerHintsExemptPackages" />
 
   <!-- Screen-size-dependent modes for picker dialogs. -->
   <java-symbol type="integer" name="time_picker_mode" />
@@ -3652,6 +3929,7 @@
   <java-symbol type="drawable" name="lockscreen_notselected" />
   <java-symbol type="drawable" name="lockscreen_selected" />
 
+  <java-symbol type="string" name="notification_header_divider_symbol" />
   <java-symbol type="string" name="notification_header_divider_symbol_with_spaces" />
   <java-symbol type="string" name="notification_compact_heads_up_reply" />
 
@@ -3676,6 +3954,7 @@
   <java-symbol type="raw" name="fallback_categories" />
 
   <java-symbol type="string" name="config_icon_mask" />
+  <java-symbol type="string" name="config_banner_mask" />
   <java-symbol type="string" name="config_batterymeterPerimeterPath" />
   <java-symbol type="string" name="config_batterymeterErrorPerimeterPath" />
   <java-symbol type="string" name="config_batterymeterFillMask" />
@@ -3701,16 +3980,30 @@
   <java-symbol type="string" name="accessibility_shortcut_disabling_service" />
   <java-symbol type="string" name="color_inversion_feature_name" />
   <java-symbol type="string" name="color_correction_feature_name" />
+  <java-symbol type="string" name="autoclick_feature_name"/>
+  <java-symbol type="string" name="mouse_keys_feature_name"/>
   <java-symbol type="string" name="reduce_bright_colors_feature_name" />
   <java-symbol type="string" name="config_defaultAccessibilityService" />
+  <java-symbol type="string" name="config_defaultSelectToSpeakService" />
+  <java-symbol type="string" name="config_defaultVoiceAccessService" />
   <java-symbol type="string" name="config_defaultAccessibilityNotificationSound" />
   <java-symbol type="string" name="accessibility_shortcut_spoken_feedback" />
   <java-symbol type="array" name="config_trustedAccessibilityServices" />
+  <java-symbol type="array" name="config_forceInvertPackageBlocklist" />
+  <java-symbol type="array" name="hsu_accessibility_targets_blocklist" />
+  <java-symbol type="array" name="keyguard_accessibility_targets_blocklist" />
 
   <java-symbol type="string" name="accessibility_select_shortcut_menu_title" />
   <java-symbol type="string" name="accessibility_edit_shortcut_menu_button_title" />
   <java-symbol type="string" name="accessibility_edit_shortcut_menu_volume_title" />
   <java-symbol type="string" name="accessibility_uncheck_legacy_item_warning" />
+  <java-symbol type="string" name="accessibility_shortcut_label_button" />
+  <java-symbol type="string" name="accessibility_shortcut_label_gesture" />
+  <java-symbol type="string" name="accessibility_shortcut_label_volume_keys" />
+  <java-symbol type="string" name="accessibility_shortcut_label_quick_settings" />
+  <java-symbol type="string" name="accessibility_shortcut_label_triple_tap" />
+  <java-symbol type="string" name="accessibility_shortcut_label_top_row_key" />
+
 
   <java-symbol type="layout" name="accessibility_enable_service_warning" />
   <java-symbol type="layout" name="accessibility_service_warning" />
@@ -3751,13 +4044,28 @@
   <java-symbol type="drawable" name="ic_accessibility_color_correction" />
   <java-symbol type="drawable" name="ic_accessibility_generic" />
   <java-symbol type="drawable" name="ic_accessibility_hearing_aid" />
+  <java-symbol type="drawable" name="ic_accessibility_hearing_aid_disconnected" />
+  <java-symbol type="drawable" name="ic_accessibility_hearing_aid_green_dot" />
+  <java-symbol type="drawable" name="ic_accessibility_hearing_aid_blue_dot" />
   <java-symbol type="drawable" name="ic_accessibility_magnification" />
   <java-symbol type="drawable" name="ic_accessibility_reduce_bright_colors" />
   <java-symbol type="drawable" name="ic_accessibility_one_handed" />
 
+  <java-symbol type="string" name="hearing_device_status_disconnected" />
+  <java-symbol type="string" name="hearing_device_status_connected" />
+  <java-symbol type="string" name="hearing_device_status_active" />
+  <java-symbol type="string" name="hearing_device_status_loading" />
+
   <java-symbol type="string" name="hearing_aids_feature_name" />
   <java-symbol type="string" name="reduce_bright_colors_feature_name" />
   <java-symbol type="string" name="one_handed_mode_feature_name" />
+
+  <java-symbol type="string" name="hearing_device_switch_phone_mic_notification_title" />
+  <java-symbol type="string" name="hearing_device_switch_hearing_mic_notification_title" />
+  <java-symbol type="string" name="hearing_device_switch_phone_mic_notification_text" />
+  <java-symbol type="string" name="hearing_device_switch_hearing_mic_notification_text" />
+  <java-symbol type="string" name="hearing_device_notification_switch_button" />
+  <java-symbol type="string" name="hearing_device_notification_settings_button" />
 
   <!-- com.android.internal.widget.RecyclerView -->
   <java-symbol type="id" name="item_touch_helper_previous_elevation"/>
@@ -3767,10 +4075,13 @@
 
   <!-- com.android.server.autofill -->
   <java-symbol type="layout" name="autofill_save"/>
+  <java-symbol type="layout" name="autofill_save_dialog_expressive"/>
   <java-symbol type="layout" name="autofill_dataset_picker"/>
   <java-symbol type="layout" name="autofill_dataset_picker_fullscreen"/>
   <java-symbol type="layout" name="autofill_dataset_picker_header_footer"/>
   <java-symbol type="layout" name="autofill_fill_dialog"/>
+  <java-symbol type="layout" name="autofill_fill_dialog_expressive"/>
+  <java-symbol type="layout" name="autofill_fill_dialog_header"/>
   <java-symbol type="id" name="autofill_save_icon"/>
   <java-symbol type="id" name="autofill" />
   <java-symbol type="id" name="autofill_dataset_footer"/>
@@ -3802,16 +4113,24 @@
   <java-symbol type="string" name="autofill" />
   <java-symbol type="string" name="autofill_picker_accessibility_title " />
   <java-symbol type="string" name="autofill_update_title" />
+  <java-symbol type="string" name="autofill_update_title_expressive" />
   <java-symbol type="string" name="autofill_update_title_with_type" />
+  <java-symbol type="string" name="autofill_update_title_with_type_expressive" />
   <java-symbol type="string" name="autofill_update_title_with_2types" />
+  <java-symbol type="string" name="autofill_update_title_with_2types_expressive" />
   <java-symbol type="string" name="autofill_update_title_with_3types" />
+  <java-symbol type="string" name="autofill_update_title_with_3types_expressive" />
   <java-symbol type="string" name="autofill_update_yes" />
   <java-symbol type="string" name="autofill_continue_yes" />
   <java-symbol type="string" name="autofill_save_accessibility_title " />
   <java-symbol type="string" name="autofill_save_title" />
+  <java-symbol type="string" name="autofill_save_title_expressive" />
   <java-symbol type="string" name="autofill_save_title_with_type" />
+  <java-symbol type="string" name="autofill_save_title_with_type_expressive" />
   <java-symbol type="string" name="autofill_save_title_with_2types" />
+  <java-symbol type="string" name="autofill_save_title_with_2types_expressive" />
   <java-symbol type="string" name="autofill_save_title_with_3types" />
+  <java-symbol type="string" name="autofill_save_title_with_3types_expressive" />
   <java-symbol type="string" name="autofill_save_yes" />
   <java-symbol type="string" name="autofill_save_no" />
   <java-symbol type="string" name="autofill_save_notnow" />
@@ -3834,6 +4153,7 @@
   <java-symbol type="integer" name="autofill_max_visible_datasets" />
   <java-symbol type="dimen" name="autofill_dialog_max_width" />
   <java-symbol type="dimen" name="autofill_dialog_offset"/>
+  <java-symbol type="dimen" name="autofill_dialog_min_margin_horizontal"/>
   <java-symbol type="dimen" name="autofill_save_outer_margin"/>
   <java-symbol type="dimen" name="autofill_button_bar_spacer_width"/>
   <java-symbol type="dimen" name="autofill_button_bar_spacer_height"/>
@@ -3844,25 +4164,34 @@
   <java-symbol type="style" name="Theme.DeviceDefault.Light.Autofill" />
   <java-symbol type="style" name="Theme.DeviceDefault.Autofill.Save" />
   <java-symbol type="style" name="Theme.DeviceDefault.Light.Autofill.Save" />
+  <java-symbol type="style" name="Theme.DeviceDefault.Autofill.Dialog" />
+  <java-symbol type="style" name="Theme.DeviceDefault.Light.Autofill.Dialog" />
 
   <java-symbol type="dimen" name="notification_small_icon_size"/>
   <java-symbol type="dimen" name="notification_big_picture_max_height"/>
   <java-symbol type="dimen" name="notification_big_picture_max_width"/>
   <java-symbol type="dimen" name="notification_right_icon_size"/>
-  <java-symbol type="dimen" name="notification_right_icon_content_margin"/>
+  <java-symbol type="dimen" name="notification_2025_right_icon_content_margin"/>
   <java-symbol type="dimen" name="notification_actions_icon_drawable_size"/>
-  <java-symbol type="dimen" name="notification_custom_view_max_image_height"/>
+  <java-symbol type="dimen" name="notification_collapsed_custom_view_max_image_height"/>
+  <java-symbol type="dimen" name="notification_hun_custom_view_max_image_height"/>
+  <java-symbol type="dimen" name="notification_expanded_custom_view_max_image_height"/>
   <java-symbol type="dimen" name="notification_custom_view_max_image_width"/>
   <java-symbol type="dimen" name="notification_person_icon_max_size" />
-
-  <java-symbol type="dimen" name="notification_small_icon_size_low_ram"/>
-  <java-symbol type="dimen" name="notification_big_picture_max_height_low_ram"/>
-  <java-symbol type="dimen" name="notification_big_picture_max_width_low_ram"/>
-  <java-symbol type="dimen" name="notification_right_icon_size_low_ram"/>
+  <java-symbol type="dimen" name="notification_progress_icon_size" />
+  <java-symbol type="dimen" name="notification_progress_tracker_width" />
+  <java-symbol type="dimen" name="notification_progress_tracker_height" />
+  <java-symbol type="dimen" name="notification_progress_segSeg_gap" />
+  <java-symbol type="dimen" name="notification_progress_segPoint_gap" />
+  <java-symbol type="dimen" name="notification_progress_segments_min_width" />
+  <java-symbol type="dimen" name="notification_progress_segments_height" />
+  <java-symbol type="dimen" name="notification_progress_segments_faded_height" />
+  <java-symbol type="dimen" name="notification_progress_segments_corner_radius" />
+  <java-symbol type="dimen" name="notification_progress_points_radius" />
+  <java-symbol type="dimen" name="notification_progress_points_corner_radius" />
+  <java-symbol type="dimen" name="notification_progress_points_inset" />
+  <java-symbol type="dimen" name="notification_bubble_size" />
   <java-symbol type="dimen" name="notification_grayscale_icon_max_size"/>
-  <java-symbol type="dimen" name="notification_custom_view_max_image_height_low_ram"/>
-  <java-symbol type="dimen" name="notification_custom_view_max_image_width_low_ram"/>
-  <java-symbol type="dimen" name="notification_person_icon_max_size_low_ram" />
 
   <!-- Accessibility fingerprint gestures -->
   <java-symbol type="string" name="capability_title_canCaptureFingerprintGestures" />
@@ -3927,16 +4256,23 @@
   <java-symbol type="string" name="notification_channel_network_available" />
   <java-symbol type="array" name="config_defaultCloudSearchServices" />
   <java-symbol type="string" name="notification_channel_vpn" />
+  <java-symbol type="string" name="notification_channel_system_time" />
   <java-symbol type="string" name="notification_channel_device_admin" />
+  <java-symbol type="string" name="notification_channel_parental_controls" />
   <java-symbol type="string" name="notification_channel_alerts" />
   <java-symbol type="string" name="notification_channel_retail_mode" />
   <java-symbol type="string" name="notification_channel_usb" />
   <java-symbol type="string" name="notification_channel_heavy_weight_app" />
   <java-symbol type="string" name="notification_channel_system_changes" />
-  <java-symbol type="string" name="notification_channel_do_not_disturb" />
   <java-symbol type="string" name="notification_channel_accessibility_magnification" />
+  <java-symbol type="string" name="notification_channel_accessibility_hearing_device" />
   <java-symbol type="string" name="notification_channel_accessibility_security_policy" />
   <java-symbol type="string" name="notification_channel_display" />
+  <java-symbol type="string" name="time_zone_change_notification_title" />
+  <java-symbol type="string" name="time_zone_change_notification_body" />
+  <java-symbol type="string" name="time_zone_offset_change_notification_title" />
+  <java-symbol type="string" name="time_zone_offset_change_notification_body_forward" />
+  <java-symbol type="string" name="time_zone_offset_change_notification_body_backward" />
   <java-symbol type="string" name="config_defaultAutofillService" />
   <java-symbol type="string" name="config_defaultFieldClassificationService" />
   <java-symbol type="string" name="config_defaultOnDeviceSpeechRecognitionService" />
@@ -3944,6 +4280,7 @@
   <java-symbol type="string" name="config_defaultWellbeingPackage" />
   <java-symbol type="string" name="config_defaultContentCaptureService" />
   <java-symbol type="string" name="config_defaultContentProtectionService" />
+  <java-symbol type="string" name="config_dynamicInstrumentationEventConsumer" />
   <java-symbol type="string" name="config_defaultAugmentedAutofillService" />
   <java-symbol type="string" name="config_defaultTranslationService" />
   <java-symbol type="string" name="config_defaultAppPredictionService" />
@@ -3968,6 +4305,7 @@
   <java-symbol type="string" name="config_ambientContextPackageNameExtraKey" />
   <java-symbol type="string" name="config_ambientContextEventArrayExtraKey" />
   <java-symbol type="string" name="config_defaultWearableSensingService" />
+  <java-symbol type="integer" name="config_maxWearableSensingServiceConcurrentConnections" />
   <java-symbol type="string" name="config_defaultOnDeviceIntelligenceService" />
   <java-symbol type="string" name="config_defaultOnDeviceSandboxedInferenceService" />
   <java-symbol type="string" name="config_onDeviceIntelligenceModelLoadedBroadcastKey" />
@@ -3977,6 +4315,7 @@
   <java-symbol type="string" name="config_retailDemoPackageSignature" />
 
   <java-symbol type="bool" name="config_systemCaptionsServiceCallsEnabled" />
+  <java-symbol type="bool" name="config_easyReaderCaptionsSupported" />
 
   <java-symbol type="string" name="notification_channel_foreground_service" />
   <java-symbol type="string" name="foreground_service_app_in_background" />
@@ -3984,7 +4323,22 @@
   <java-symbol type="string" name="foreground_service_tap_for_details" />
   <java-symbol type="string" name="foreground_service_multiple_separator" />
 
+  <java-symbol type="string" name="config_defaultContentSafetyService" />
+  <java-symbol type="string" name="config_defaultContentSafetyIsolatedService" />
+  <java-symbol type="string" name="config_defaultContentSafetyPccService" />
+  <java-symbol type="string" name="config_defaultContentSafetySettingsService" />
+
   <java-symbol type="bool" name="config_enableCredentialFactoryResetProtection" />
+  <java-symbol type="bool" name="config_disableWeaverOnUnsecuredUsers" />
+  <java-symbol type="bool" name="config_softwareLskfRateLimiterEnforcing" />
+  <java-symbol type="string" name="config_lockscreenLockoutShortlink" />
+
+  <java-symbol type="bool" name="config_lockPinEnhancedPrivacyDefault" />
+  <java-symbol type="bool" name="config_lockPatternVisibleDefault" />
+
+  <java-symbol type="bool" name="config_enableFailedAuthLock" />
+  <java-symbol type="integer" name="config_maxAllowedFailedAuthAttempts" />
+  <java-symbol type="bool" name="config_enableFailedAuthLockToggle" />
 
   <!-- ETWS primary messages -->
   <java-symbol type="string" name="etws_primary_default_message_earthquake" />
@@ -4021,13 +4375,19 @@
 
   <java-symbol type="bool" name="config_handleVolumeKeysInWindowManager" />
   <java-symbol type="bool" name="config_handleVolumeAliasesUsingVolumeGroups" />
+  <java-symbol type="integer" name="config_tvLongPressVolumeKeysPerAdjustment" />
+  <java-symbol type="dimen" name="config_tvLongPressVolumeAdjustmentScaleFactor" />
   <java-symbol type="dimen" name="config_inCallNotificationVolume" />
   <java-symbol type="string" name="config_inCallNotificationSound" />
   <java-symbol type="string" name="config_cameraShutterSound" />
   <java-symbol type="integer" name="config_autoGroupAtCount" />
   <java-symbol type="bool" name="config_dozeAlwaysOnDisplayAvailable" />
   <java-symbol type="bool" name="config_dozePickupGestureEnabled" />
+  <java-symbol type="bool" name="config_dozeEnabled" />
+  <java-symbol type="bool" name="config_dozeTapGestureEnabled" />
+  <java-symbol type="bool" name="config_dozeDoubleTapGestureEnabled" />
   <java-symbol type="bool" name="config_dozeAlwaysOnEnabled" />
+  <java-symbol type="bool" name="config_dozeSupportsAodInactivityDetection" />
   <java-symbol type="bool" name="config_dozeSupportsAodWallpaper" />
   <java-symbol type="bool" name="config_displayBlanksAfterDoze" />
   <java-symbol type="bool" name="config_displayBrightnessBucketsInDoze" />
@@ -4035,6 +4395,18 @@
   <java-symbol type="integer" name="config_storageManagerDaystoRetainDefault" />
   <java-symbol type="string" name="config_headlineFontFamily" />
   <java-symbol type="string" name="config_headlineFontFamilyMedium" />
+  <java-symbol type="string" name="config_bodyFontFamily" />
+
+
+  <java-symbol type="integer" name="config_pressedStateDurationMillis" />
+  <java-symbol type="integer" name="config_tapTimeoutMillis" />
+  <java-symbol type="integer" name="config_jumpTapTimeoutMillis" />
+  <java-symbol type="integer" name="config_doubleTapTimeoutMillis" />
+  <java-symbol type="integer" name="config_doubleTapMinTimeMillis" />
+  <java-symbol type="integer" name="config_zoomControlsTimeoutMillis" />
+  <java-symbol type="integer" name="config_defaultActionModeHideDurationMillis" />
+  <java-symbol type="dimen" name="config_hoverTapSlop" />
+  <java-symbol type="dimen" name="config_scrollFriction" />
 
   <java-symbol type="drawable" name="stat_sys_vitals" />
 
@@ -4054,7 +4426,7 @@
 
   <java-symbol type="layout" name="notification_template_messaging_text_message" />
   <java-symbol type="layout" name="notification_template_messaging_image_message" />
-  <java-symbol type="layout" name="notification_template_messaging_group" />
+  <java-symbol type="layout" name="notification_2025_messaging_group" />
   <java-symbol type="id" name="message_text" />
   <java-symbol type="id" name="message_name" />
   <java-symbol type="id" name="message_icon" />
@@ -4070,8 +4442,9 @@
   <java-symbol type="id" name="bubble_button" />
   <java-symbol type="id" name="snooze_button" />
   <java-symbol type="dimen" name="text_size_body_2_material" />
-  <java-symbol type="dimen" name="notification_icon_circle_size" />
+  <java-symbol type="drawable" name="notification_2025_conversation_icon_background" />
   <java-symbol type="drawable" name="notification_icon_circle" />
+  <java-symbol type="drawable" name="notification_progress_icon_background" />
   <java-symbol type="dimen" name="messaging_avatar_size" />
   <java-symbol type="dimen" name="messaging_group_sending_progress_size" />
   <java-symbol type="dimen" name="messaging_image_rounding" />
@@ -4090,10 +4463,7 @@
   <java-symbol type="layout" name="slice_grid" />
   <java-symbol type="layout" name="slice_message_local" />
   <java-symbol type="layout" name="slice_message" />
-  <java-symbol type="layout" name="slice_title" />
-  <java-symbol type="layout" name="slice_secondary_text" />
   <java-symbol type="layout" name="slice_remote_input" />
-  <java-symbol type="layout" name="slice_small_template" />
   <java-symbol type="id" name="remote_input_progress" />
   <java-symbol type="id" name="remote_input_send" />
   <java-symbol type="id" name="remote_input" />
@@ -4119,6 +4489,7 @@
 
   <java-symbol type="string" name="keyguard_accessibility_pattern_unlock" />
   <java-symbol type="string" name="keyguard_accessibility_pin_unlock" />
+  <java-symbol type="string" name="keyguard_accessibility_secure_lock_device_biometric_unlock" />
   <java-symbol type="string" name="keyguard_accessibility_sim_pin_unlock" />
   <java-symbol type="string" name="keyguard_accessibility_sim_puk_unlock" />
   <java-symbol type="string" name="keyguard_accessibility_password_unlock" />
@@ -4159,11 +4530,6 @@
 
   <!-- For Wear devices -->
   <java-symbol type="array" name="config_wearActivityModeRadios" />
-
-  <java-symbol type="string" name="zen_upgrade_notification_title" />
-  <java-symbol type="string" name="zen_upgrade_notification_content" />
-  <java-symbol type="string" name="zen_upgrade_notification_visd_title" />
-  <java-symbol type="string" name="zen_upgrade_notification_visd_content" />
 
   <java-symbol type="string" name="review_notification_settings_title" />
   <java-symbol type="string" name="review_notification_settings_text" />
@@ -4220,7 +4586,6 @@
   <java-symbol type="attr" name="opticalInsetRight" />
   <java-symbol type="attr" name="opticalInsetBottom" />
 
-  <java-symbol type="drawable" name="ic_lock_lockdown" />
   <java-symbol type="drawable" name="ic_arrow_forward" />
   <java-symbol type="drawable" name="ic_permission" />
 
@@ -4257,10 +4622,6 @@
   <java-symbol type="bool" name="config_unfoldTransitionHapticsEnabled" />
   <java-symbol type="integer" name="config_unfoldTransitionHalfFoldedTimeout" />
   <java-symbol type="array" name="config_perDeviceStateRotationLockDefaults" />
-
-
-  <java-symbol type="array" name="config_disableApksUnlessMatchedSku_apk_list" />
-  <java-symbol type="array" name="config_disableApkUnlessMatchedSku_skus_list" />
 
   <java-symbol type="string" name="config_misprovisionedDeviceModel" />
   <java-symbol type="string" name="config_misprovisionedBrandValue" />
@@ -4313,6 +4674,11 @@
 
   <!-- For Attention Service -->
   <java-symbol type="integer" name="config_attentionMaximumExtension" />
+
+  <java-symbol type="bool" name="config_defaultPreventScreenTimeoutEnabled" />
+  <java-symbol type="integer" name="config_defaultPreventScreenTimeoutForMillis" />
+  <java-symbol type="integer" name="config_defaultMaxDurationBetweenUndimsMillis" />
+  <java-symbol type="integer" name="config_defaultUndimsRequired" />
 
   <java-symbol type="string" name="config_incidentReportApproverPackage" />
   <java-symbol type="array" name="config_restrictedImagesServices" />
@@ -4442,6 +4808,10 @@
 
   <java-symbol type="string" name="config_factoryResetPackage" />
   <java-symbol type="array" name="config_highRefreshRateBlacklist" />
+  <java-symbol type="array" name="config_angleAllowList" />
+  <java-symbol type="array" name="config_angleDenyList" />
+  <java-symbol type="bool" name="config_angleForGamesEnabled" />
+  <java-symbol type="array" name="config_angleGlobalDenyList" />
   <java-symbol type="array" name="config_forceSlowJpegModeList" />
   <java-symbol type="array" name="pause_wallpaper_render_when_state_change" />
   <java-symbol type="bool" name="config_pauseWallpaperRenderWhenStateChangeEnabled" />
@@ -4506,6 +4876,7 @@
   <java-symbol type="string" name="config_rawContactsLocalAccountName" />
   <java-symbol type="string" name="config_rawContactsLocalAccountType" />
   <java-symbol type="array" name="config_rawContactsEligibleDefaultAccountTypes" />
+  <java-symbol type="bool" name="config_rawContactsAccountRestrictionEnabled" />
 
   <!-- For App Standby -->
   <java-symbol type="string" name="as_app_forced_to_restricted_bucket" />
@@ -4533,6 +4904,9 @@
   <!-- For app process exit info tracking -->
   <java-symbol type="integer" name="config_app_exit_info_history_list_size" />
 
+  <!-- For app process start info tracking -->
+  <java-symbol type="integer" name="config_app_start_info_history_list_size" />
+
   <java-symbol type="array" name="config_defaultImperceptibleKillingExemptionPkgs" />
   <java-symbol type="array" name="config_defaultImperceptibleKillingExemptionProcStates" />
 
@@ -4540,11 +4914,7 @@
   <java-symbol type="dimen" name="importance_ring_stroke_width" />
   <java-symbol type="dimen" name="importance_ring_anim_max_stroke_width" />
   <java-symbol type="dimen" name="importance_ring_size" />
-  <java-symbol type="dimen" name="conversation_icon_size_badged" />
-  <java-symbol type="dimen" name="conversation_icon_circle_start" />
-  <java-symbol type="dimen" name="notification_icon_circle_start" />
 
-  <java-symbol type="attr" name="notificationHeaderTextAppearance" />
   <java-symbol type="string" name="conversation_single_line_name_display" />
   <java-symbol type="string" name="conversation_single_line_image_placeholder" />
   <java-symbol type="string" name="conversation_title_fallback_one_to_one" />
@@ -4553,44 +4923,25 @@
   <java-symbol type="id" name="conversation_icon_badge" />
   <java-symbol type="id" name="conversation_icon_badge_ring" />
   <java-symbol type="id" name="conversation_icon_badge_bg" />
-  <java-symbol type="id" name="expand_button_container" />
-  <java-symbol type="id" name="expand_button_a11y_container" />
   <java-symbol type="id" name="expand_button_touch_container" />
   <java-symbol type="id" name="reply_action_container" />
   <java-symbol type="id" name="messaging_group_content_container" />
-  <java-symbol type="id" name="expand_button_and_content_container" />
-  <java-symbol type="id" name="conversation_header" />
   <java-symbol type="id" name="conversation_face_pile_bottom_background" />
   <java-symbol type="id" name="conversation_face_pile_bottom" />
   <java-symbol type="id" name="conversation_face_pile_top" />
   <java-symbol type="id" name="conversation_face_pile" />
-  <java-symbol type="id" name="conversation_text" />
   <java-symbol type="id" name="message_icon_container" />
   <java-symbol type="id" name="conversation_image_message_container" />
   <java-symbol type="id" name="conversation_icon_container" />
   <java-symbol type="dimen" name="messaging_group_singleline_sender_padding_end" />
-  <java-symbol type="dimen" name="conversation_badge_protrusion" />
-  <java-symbol type="dimen" name="conversation_avatar_size" />
-  <java-symbol type="dimen" name="conversation_avatar_size_group_expanded" />
-  <java-symbol type="dimen" name="conversation_face_pile_avatar_size" />
-  <java-symbol type="dimen" name="conversation_face_pile_avatar_size_group_expanded" />
   <java-symbol type="dimen" name="conversation_compact_face_pile_size" />
   <java-symbol type="dimen" name="conversation_compact_face_pile_avatar_size" />
   <java-symbol type="dimen" name="conversation_compact_face_pile_protection_width" />
-  <java-symbol type="dimen" name="conversation_face_pile_protection_width" />
-  <java-symbol type="dimen" name="conversation_face_pile_protection_width_expanded" />
-  <java-symbol type="dimen" name="conversation_badge_protrusion_group_expanded" />
-  <java-symbol type="dimen" name="conversation_badge_protrusion_group_expanded_face_pile" />
-  <java-symbol type="dimen" name="conversation_content_start" />
-  <java-symbol type="dimen" name="expanded_group_conversation_message_padding" />
-  <java-symbol type="dimen" name="messaging_layout_icon_padding_start" />
-  <java-symbol type="dimen" name="conversation_header_expanded_padding_end" />
-  <java-symbol type="dimen" name="conversation_icon_container_top_padding" />
-  <java-symbol type="dimen" name="conversation_icon_container_top_padding_small_avatar" />
-  <java-symbol type="layout" name="notification_template_material_conversation" />
+  <java-symbol type="layout" name="notification_2025_template_collapsed_conversation" />
+  <java-symbol type="layout" name="notification_2025_template_expanded_conversation" />
   <java-symbol type="dimen" name="button_padding_horizontal_material" />
   <java-symbol type="dimen" name="button_inset_horizontal_material" />
-  <java-symbol type="layout" name="conversation_face_pile_layout" />
+  <java-symbol type="layout" name="notification_2025_conversation_face_pile_layout" />
   <java-symbol type="string" name="unread_convo_overflow" />
   <java-symbol type="drawable" name="conversation_badge_background" />
   <java-symbol type="drawable" name="conversation_badge_ring" />
@@ -4598,7 +4949,8 @@
   <java-symbol type="dimen" name="importance_ring_stroke_width" />
   <java-symbol type="dimen" name="importance_ring_anim_max_stroke_width" />
   <java-symbol type="dimen" name="importance_ring_size" />
-  <java-symbol type="dimen" name="conversation_icon_size_badged" />
+  <java-symbol type="dimen" name="notification_2025_conversation_icon_badge_size" />
+  <java-symbol type="dimen" name="notification_2025_icon_circle_padding" />
 
   <!-- Intent resolver and share sheet -->
   <java-symbol type="string" name="resolver_personal_tab" />
@@ -4616,6 +4968,8 @@
   <java-symbol type="id" name="resolver_empty_state_container" />
   <java-symbol type="id" name="button_bar_container" />
   <java-symbol type="id" name="title_container" />
+  <java-symbol type="id" name="shortcuts_container" />
+  <java-symbol type="id" name="chooser_row" />
   <java-symbol type="string" name="resolver_cross_profile_blocked" />
   <java-symbol type="string" name="resolver_cant_share_with_work_apps_explanation" />
   <java-symbol type="string" name="resolver_cant_share_with_personal_apps_explanation" />
@@ -4625,6 +4979,9 @@
   <java-symbol type="string" name="resolver_no_work_apps_available" />
   <java-symbol type="string" name="resolver_no_personal_apps_available" />
   <java-symbol type="string" name="resolver_switch_on_work" />
+  <java-symbol type="string" name="shortcut_group_a11y_title" />
+  <java-symbol type="string" name="suggested_apps_group_a11y_title" />
+  <java-symbol type="string" name="all_apps_group_a11y_title" />
   <java-symbol type="drawable" name="ic_screenshot_edit" />
   <java-symbol type="dimen" name="resolver_empty_state_height" />
   <java-symbol type="dimen" name="resolver_empty_state_height_with_tabs" />
@@ -4636,6 +4993,7 @@
   <java-symbol type="dimen" name="resolver_empty_state_container_padding_top" />
   <java-symbol type="dimen" name="resolver_empty_state_container_padding_bottom" />
   <java-symbol type="dimen" name="resolver_profile_tab_margin" />
+  <java-symbol type="bool" name="config_resolverActivityFilterLastUsed" />
 
   <java-symbol type="string" name="config_deviceSpecificDisplayAreaPolicyProvider" />
 
@@ -4652,15 +5010,14 @@
   <!-- The max scale for the wallpaper when it's zoomed in -->
   <java-symbol type="dimen" name="config_wallpaperMaxScale"/>
 
-  <!-- Set to true to offset the wallpaper when using multiple displays so that it's centered
-        at the same position than in the largest display. -->
-  <java-symbol type="bool" name="config_offsetWallpaperToCenterOfLargestDisplay" />
-
   <!-- Set to true to enable the user switcher on the keyguard. -->
   <java-symbol type="bool" name="config_keyguardUserSwitcher" />
 
   <!-- If true, show multiuser switcher by default unless the user specifically disables it. -->
   <java-symbol type="bool" name="config_showUserSwitcherByDefault" />
+  <java-symbol type="bool" name="config_allowChangeUserSwitcherEnabled" />
+  <java-symbol type="bool" name="config_enableUserSwitcherUponUserCreation" />
+  <java-symbol type="bool" name="config_userSwitchingMustGoThroughLoginScreen" />
 
   <!-- Set to true to make assistant show in front of the dream/screensaver. -->
   <java-symbol type="bool" name="config_assistantOnTopOfDream"/>
@@ -4720,6 +5077,7 @@
   <java-symbol type="bool" name="device_idle_wait_for_unlock" />
   <java-symbol type="bool" name="device_idle_use_window_alarms" />
   <java-symbol type="bool" name="device_idle_use_mode_manager" />
+  <java-symbol type="bool" name="device_idle_use_non_wakeup_deep_alarms" />
 
   <!-- Binder heavy hitter watcher configs -->
   <java-symbol type="bool" name="config_defaultBinderHeavyHitterWatcherEnabled" />
@@ -4731,6 +5089,8 @@
 
   <java-symbol type="dimen" name="default_background_blur_radius" />
   <java-symbol type="array" name="config_keep_warming_services" />
+  <java-symbol type="string" name="config_virtual_gamepad_package_name" />
+  <java-symbol type="string" name="config_virtual_gamepad_activity_name" />
   <java-symbol type="string" name="config_display_features" />
   <java-symbol type="array" name="config_device_state_postures" />
   <java-symbol type="array" name="config_deviceTabletopRotations" />
@@ -4774,6 +5134,8 @@
   <java-symbol type="bool" name="config_isCompatFakeFocusEnabled" />
   <java-symbol type="bool" name="config_isWindowManagerCameraCompatTreatmentEnabled" />
   <java-symbol type="bool" name="config_isWindowManagerCameraCompatSplitScreenAspectRatioEnabled" />
+  <java-symbol type="bool" name="config_isCameraCompatSimulateRequestedOrientationTreatmentEnabled" />
+  <java-symbol type="bool" name="config_isCameraCompatSimReqOrientationLandscapeTreatmentEnabled" />
   <java-symbol type="bool" name="config_skipActivityRelaunchWhenDocking" />
 
   <java-symbol type="bool" name="config_hideDisplayCutoutWithDisplayArea" />
@@ -4787,6 +5149,7 @@
   <java-symbol type="bool" name="config_magnification_area" />
   <java-symbol type="bool" name="config_magnification_always_on_enabled" />
   <java-symbol type="bool" name="config_magnification_keep_zoom_level_when_context_changed" />
+  <java-symbol type="bool" name="config_magnification_magnify_keyboard_default" />
 
   <java-symbol type="bool" name="config_trackerAppNeedsPermissions"/>
   <!-- FullScreenMagnification thumbnail -->
@@ -5053,6 +5416,12 @@
   <java-symbol type="bool" name="config_cecQuerySadMaxDisabled_allowed" />
   <java-symbol type="bool" name="config_cecQuerySadMaxDisabled_default" />
 
+  <java-symbol type="bool" name="config_cecTvBehaviorOnStandbyMessage_userConfigurable" />
+  <java-symbol type="bool" name="config_cecTvBehaviorOnStandbyMessageGoToSleep_allowed" />
+  <java-symbol type="bool" name="config_cecTvBehaviorOnStandbyMessageGoToSleep_default" />
+  <java-symbol type="bool" name="config_cecTvBehaviorOnStandbyMessageGoToDream_allowed" />
+  <java-symbol type="bool" name="config_cecTvBehaviorOnStandbyMessageGoToDream_default" />
+
   <!-- eARC Configuration -->
   <java-symbol type="bool" name="config_earcEnabled_userConfigurable" />
   <java-symbol type="bool" name="config_earcFeatureEnabled_allowed" />
@@ -5064,6 +5433,7 @@
   <java-symbol type="id" name="remote_views_next_child" />
   <java-symbol type="id" name="remote_views_stable_id" />
   <java-symbol type="id" name="remote_views_override_id" />
+  <java-symbol type="id" name="remoteViewsMetricsId" />
 
   <!-- View and control prompt -->
   <java-symbol type="drawable" name="ic_accessibility_24dp" />
@@ -5073,10 +5443,8 @@
   <java-symbol type="string" name="ui_translation_accessibility_translated_text" />
   <java-symbol type="string" name="ui_translation_accessibility_translation_finished" />
 
-  <java-symbol type="layout" name="notification_expand_button"/>
   <java-symbol type="id" name="close_button" />
   <java-symbol type="layout" name="notification_close_button"/>
-  <java-symbol type="id" name="notification_buttons_column" />
 
   <java-symbol type="bool" name="config_supportsMicToggle" />
   <java-symbol type="bool" name="config_supportsCamToggle" />
@@ -5096,8 +5464,6 @@
   <java-symbol type="integer" name="config_hotwordDetectedResultMaxBundleSize" />
 
   <java-symbol type="dimen" name="config_wallpaperDimAmount" />
-
-  <java-symbol type="bool" name="config_volumeAdjustmentForRemoteGroupSessions" />
 
   <java-symbol type="integer" name="config_mediaOutputSwitchDialogVersion" />
 
@@ -5139,6 +5505,7 @@
   <java-symbol type="string" name="config_wearMediaControlsPackage"/>
   <java-symbol type="string" name="config_wearMediaSessionsPackage"/>
   <java-symbol type="string" name="config_defaultQrCodeComponent"/>
+  <java-symbol type="string" name="config_defaultQrCodeComponentIntentAction"/>
 
   <java-symbol type="dimen" name="secondary_rounded_corner_radius" />
   <java-symbol type="dimen" name="secondary_rounded_corner_radius_top" />
@@ -5237,11 +5604,14 @@
   <java-symbol type="integer" name="config_deviceStateConcurrentRearDisplay" />
   <java-symbol type="string" name="config_rearDisplayPhysicalAddress" />
 
+  <java-symbol type="integer" name="config_virtualDisplayLimit" />
+  <java-symbol type="integer" name="config_virtualDisplayLimitPerPackage" />
+
   <!-- For app language picker -->
   <java-symbol type="string" name="system_locale_title" />
   <java-symbol type="layout" name="app_language_picker_system_default" />
   <java-symbol type="layout" name="app_language_picker_system_current" />
-  <java-symbol type="layout" name="app_language_picker_current_locale_item" />
+  <java-symbol type="layout" name="app_language_picker_locale_item" />
   <java-symbol type="id" name="system_locale_subtitle" />
   <java-symbol type="id" name="language_picker_item" />
   <java-symbol type="id" name="language_picker_header" />
@@ -5272,134 +5642,392 @@
   <java-symbol type="string" name="keyboard_layout_notification_multiple_selected_message"/>
 
   <!-- For redacted notifications and screen sharing-->
+  <java-symbol type="string" name="app_locked_new_notification"/>
+  <java-symbol type="string" name="app_locked_notification_message"/>
   <java-symbol type="string" name="redacted_notification_message"/>
   <java-symbol type="string" name="redacted_notification_action_title"/>
   <java-symbol type="string" name="screen_not_shared_sensitive_content"/>
 
   <java-symbol type="bool" name="config_batteryStatsResetOnUnplugHighBatteryLevel" />
+  <java-symbol type="integer" name="config_batteryStatsHighBatteryLevelAfterCharge" />
   <java-symbol type="bool" name="config_batteryStatsResetOnUnplugAfterSignificantCharge" />
   <java-symbol type="string" name="config_powerStatsThrottlePeriods" />
   <java-symbol type="integer" name="config_powerStatsAggregationPeriod" />
   <java-symbol type="integer" name="config_aggregatedPowerStatsSpanDuration" />
+  <java-symbol type="integer" name="config_accumulatedBatteryUsageStatsSpanSize" />
+  <java-symbol type="integer" name="config_batteryHistoryStorageSize" />
+  <java-symbol type="integer" name="config_batteryHistoryDumpWindowSize" />
+  <java-symbol type="integer" name="config_batteryHistoryDumpCheckinWindowSize" />
+  <java-symbol type="integer" name="config_batteryHistoryDumpRealCheckinWindowSize" />
+  <java-symbol type="integer" name="config_powerStatsLogPeriodLowFrequencyMs" />
+  <java-symbol type="integer" name="config_powerStatsLogPeriodHighFrequencyMs" />
 
-  <java-symbol name="materialColorOnSecondaryFixedVariant" type="attr"/>
-  <java-symbol name="materialColorOnTertiaryFixedVariant" type="attr"/>
-  <java-symbol name="materialColorSurfaceContainerLowest" type="attr"/>
-  <java-symbol name="materialColorOnPrimaryFixedVariant" type="attr"/>
-  <java-symbol name="materialColorOnSecondaryContainer" type="attr"/>
-  <java-symbol name="materialColorOnTertiaryContainer" type="attr"/>
-  <java-symbol name="materialColorSurfaceContainerLow" type="attr"/>
-  <java-symbol name="materialColorOnPrimaryContainer" type="attr"/>
-  <java-symbol name="materialColorSecondaryFixedDim" type="attr"/>
-  <java-symbol name="materialColorOnErrorContainer" type="attr"/>
-  <java-symbol name="materialColorOnSecondaryFixed" type="attr"/>
-  <java-symbol name="materialColorOnSurfaceInverse" type="attr"/>
-  <java-symbol name="materialColorTertiaryFixedDim" type="attr"/>
-  <java-symbol name="materialColorOnTertiaryFixed" type="attr"/>
-  <java-symbol name="materialColorPrimaryFixedDim" type="attr"/>
-  <java-symbol name="materialColorSecondaryContainer" type="attr"/>
-  <java-symbol name="materialColorErrorContainer" type="attr"/>
-  <java-symbol name="materialColorOnPrimaryFixed" type="attr"/>
-  <java-symbol name="materialColorPrimaryInverse" type="attr"/>
-  <java-symbol name="materialColorSecondaryFixed" type="attr"/>
-  <java-symbol name="materialColorSurfaceInverse" type="attr"/>
-  <java-symbol name="materialColorSurfaceVariant" type="attr"/>
-  <java-symbol name="materialColorTertiaryContainer" type="attr"/>
-  <java-symbol name="materialColorTertiaryFixed" type="attr"/>
-  <java-symbol name="materialColorPrimaryContainer" type="attr"/>
-  <java-symbol name="materialColorOnBackground" type="attr"/>
-  <java-symbol name="materialColorPrimaryFixed" type="attr"/>
-  <java-symbol name="materialColorOnSecondary" type="attr"/>
-  <java-symbol name="materialColorOnTertiary" type="attr"/>
-  <java-symbol name="materialColorSurfaceDim" type="attr"/>
-  <java-symbol name="materialColorSurfaceBright" type="attr"/>
-  <java-symbol name="materialColorOnError" type="attr"/>
-  <java-symbol name="materialColorSurface" type="attr"/>
-  <java-symbol name="materialColorSurfaceContainerHigh" type="attr"/>
-  <java-symbol name="materialColorSurfaceContainerHighest" type="attr"/>
-  <java-symbol name="materialColorOnSurfaceVariant" type="attr"/>
-  <java-symbol name="materialColorOutline" type="attr"/>
-  <java-symbol name="materialColorOutlineVariant" type="attr"/>
-  <java-symbol name="materialColorOnPrimary" type="attr"/>
-  <java-symbol name="materialColorOnSurface" type="attr"/>
-  <java-symbol name="materialColorSurfaceContainer" type="attr"/>
-  <java-symbol name="materialColorPrimary" type="attr"/>
-  <java-symbol name="materialColorSecondary" type="attr"/>
-  <java-symbol name="materialColorTertiary" type="attr"/>
-  <java-symbol name="materialColorError" type="attr"/>
+  <!--Dynamic Tokens-->
+  <java-symbol name="system_accent1_0_light" type="color"/>
+  <java-symbol name="system_accent1_10_light" type="color"/>
+  <java-symbol name="system_accent1_50_light" type="color"/>
+  <java-symbol name="system_accent1_100_light" type="color"/>
+  <java-symbol name="system_accent1_200_light" type="color"/>
+  <java-symbol name="system_accent1_300_light" type="color"/>
+  <java-symbol name="system_accent1_400_light" type="color"/>
+  <java-symbol name="system_accent1_500_light" type="color"/>
+  <java-symbol name="system_accent1_600_light" type="color"/>
+  <java-symbol name="system_accent1_700_light" type="color"/>
+  <java-symbol name="system_accent1_800_light" type="color"/>
+  <java-symbol name="system_accent1_900_light" type="color"/>
+  <java-symbol name="system_accent1_1000_light" type="color"/>
+  <java-symbol name="system_accent2_0_light" type="color"/>
+  <java-symbol name="system_accent2_10_light" type="color"/>
+  <java-symbol name="system_accent2_50_light" type="color"/>
+  <java-symbol name="system_accent2_100_light" type="color"/>
+  <java-symbol name="system_accent2_200_light" type="color"/>
+  <java-symbol name="system_accent2_300_light" type="color"/>
+  <java-symbol name="system_accent2_400_light" type="color"/>
+  <java-symbol name="system_accent2_500_light" type="color"/>
+  <java-symbol name="system_accent2_600_light" type="color"/>
+  <java-symbol name="system_accent2_700_light" type="color"/>
+  <java-symbol name="system_accent2_800_light" type="color"/>
+  <java-symbol name="system_accent2_900_light" type="color"/>
+  <java-symbol name="system_accent2_1000_light" type="color"/>
+  <java-symbol name="system_accent3_0_light" type="color"/>
+  <java-symbol name="system_accent3_10_light" type="color"/>
+  <java-symbol name="system_accent3_50_light" type="color"/>
+  <java-symbol name="system_accent3_100_light" type="color"/>
+  <java-symbol name="system_accent3_200_light" type="color"/>
+  <java-symbol name="system_accent3_300_light" type="color"/>
+  <java-symbol name="system_accent3_400_light" type="color"/>
+  <java-symbol name="system_accent3_500_light" type="color"/>
+  <java-symbol name="system_accent3_600_light" type="color"/>
+  <java-symbol name="system_accent3_700_light" type="color"/>
+  <java-symbol name="system_accent3_800_light" type="color"/>
+  <java-symbol name="system_accent3_900_light" type="color"/>
+  <java-symbol name="system_accent3_1000_light" type="color"/>
+  <java-symbol name="system_neutral1_0_light" type="color"/>
+  <java-symbol name="system_neutral1_10_light" type="color"/>
+  <java-symbol name="system_neutral1_50_light" type="color"/>
+  <java-symbol name="system_neutral1_100_light" type="color"/>
+  <java-symbol name="system_neutral1_200_light" type="color"/>
+  <java-symbol name="system_neutral1_300_light" type="color"/>
+  <java-symbol name="system_neutral1_400_light" type="color"/>
+  <java-symbol name="system_neutral1_500_light" type="color"/>
+  <java-symbol name="system_neutral1_600_light" type="color"/>
+  <java-symbol name="system_neutral1_700_light" type="color"/>
+  <java-symbol name="system_neutral1_800_light" type="color"/>
+  <java-symbol name="system_neutral1_900_light" type="color"/>
+  <java-symbol name="system_neutral1_1000_light" type="color"/>
+  <java-symbol name="system_neutral2_0_light" type="color"/>
+  <java-symbol name="system_neutral2_10_light" type="color"/>
+  <java-symbol name="system_neutral2_50_light" type="color"/>
+  <java-symbol name="system_neutral2_100_light" type="color"/>
+  <java-symbol name="system_neutral2_200_light" type="color"/>
+  <java-symbol name="system_neutral2_300_light" type="color"/>
+  <java-symbol name="system_neutral2_400_light" type="color"/>
+  <java-symbol name="system_neutral2_500_light" type="color"/>
+  <java-symbol name="system_neutral2_600_light" type="color"/>
+  <java-symbol name="system_neutral2_700_light" type="color"/>
+  <java-symbol name="system_neutral2_800_light" type="color"/>
+  <java-symbol name="system_neutral2_900_light" type="color"/>
+  <java-symbol name="system_neutral2_1000_light" type="color"/>
+  <java-symbol name="system_error_0_light" type="color"/>
+  <java-symbol name="system_error_10_light" type="color"/>
+  <java-symbol name="system_error_50_light" type="color"/>
+  <java-symbol name="system_error_100_light" type="color"/>
+  <java-symbol name="system_error_200_light" type="color"/>
+  <java-symbol name="system_error_300_light" type="color"/>
+  <java-symbol name="system_error_400_light" type="color"/>
+  <java-symbol name="system_error_500_light" type="color"/>
+  <java-symbol name="system_error_600_light" type="color"/>
+  <java-symbol name="system_error_700_light" type="color"/>
+  <java-symbol name="system_error_800_light" type="color"/>
+  <java-symbol name="system_error_900_light" type="color"/>
+  <java-symbol name="system_error_1000_light" type="color"/>
 
-  <java-symbol name="customColorWidgetBackground" type="attr"/>
-  <java-symbol name="customColorClockHour" type="attr"/>
-  <java-symbol name="customColorClockMinute" type="attr"/>
-  <java-symbol name="customColorClockSecond" type="attr"/>
-  <java-symbol name="customColorThemeApp" type="attr"/>
-  <java-symbol name="customColorOnThemeApp" type="attr"/>
-  <java-symbol name="customColorThemeAppRing" type="attr"/>
-  <java-symbol name="customColorThemeNotif" type="attr"/>
-  <java-symbol name="customColorBrandA" type="attr"/>
-  <java-symbol name="customColorBrandB" type="attr"/>
-  <java-symbol name="customColorBrandC" type="attr"/>
-  <java-symbol name="customColorBrandD" type="attr"/>
-  <java-symbol name="customColorUnderSurface" type="attr"/>
-  <java-symbol name="customColorShadeActive" type="attr"/>
-  <java-symbol name="customColorOnShadeActive" type="attr"/>
-  <java-symbol name="customColorOnShadeActiveVariant" type="attr"/>
-  <java-symbol name="customColorShadeInactive" type="attr"/>
-  <java-symbol name="customColorOnShadeInactive" type="attr"/>
-  <java-symbol name="customColorOnShadeInactiveVariant" type="attr"/>
-  <java-symbol name="customColorShadeDisabled" type="attr"/>
-  <java-symbol name="customColorOverviewBackground" type="attr"/>
+  <java-symbol name="system_accent1_0_dark" type="color"/>
+  <java-symbol name="system_accent1_10_dark" type="color"/>
+  <java-symbol name="system_accent1_50_dark" type="color"/>
+  <java-symbol name="system_accent1_100_dark" type="color"/>
+  <java-symbol name="system_accent1_200_dark" type="color"/>
+  <java-symbol name="system_accent1_300_dark" type="color"/>
+  <java-symbol name="system_accent1_400_dark" type="color"/>
+  <java-symbol name="system_accent1_500_dark" type="color"/>
+  <java-symbol name="system_accent1_600_dark" type="color"/>
+  <java-symbol name="system_accent1_700_dark" type="color"/>
+  <java-symbol name="system_accent1_800_dark" type="color"/>
+  <java-symbol name="system_accent1_900_dark" type="color"/>
+  <java-symbol name="system_accent1_1000_dark" type="color"/>
+  <java-symbol name="system_accent2_0_dark" type="color"/>
+  <java-symbol name="system_accent2_10_dark" type="color"/>
+  <java-symbol name="system_accent2_50_dark" type="color"/>
+  <java-symbol name="system_accent2_100_dark" type="color"/>
+  <java-symbol name="system_accent2_200_dark" type="color"/>
+  <java-symbol name="system_accent2_300_dark" type="color"/>
+  <java-symbol name="system_accent2_400_dark" type="color"/>
+  <java-symbol name="system_accent2_500_dark" type="color"/>
+  <java-symbol name="system_accent2_600_dark" type="color"/>
+  <java-symbol name="system_accent2_700_dark" type="color"/>
+  <java-symbol name="system_accent2_800_dark" type="color"/>
+  <java-symbol name="system_accent2_900_dark" type="color"/>
+  <java-symbol name="system_accent2_1000_dark" type="color"/>
+  <java-symbol name="system_accent3_0_dark" type="color"/>
+  <java-symbol name="system_accent3_10_dark" type="color"/>
+  <java-symbol name="system_accent3_50_dark" type="color"/>
+  <java-symbol name="system_accent3_100_dark" type="color"/>
+  <java-symbol name="system_accent3_200_dark" type="color"/>
+  <java-symbol name="system_accent3_300_dark" type="color"/>
+  <java-symbol name="system_accent3_400_dark" type="color"/>
+  <java-symbol name="system_accent3_500_dark" type="color"/>
+  <java-symbol name="system_accent3_600_dark" type="color"/>
+  <java-symbol name="system_accent3_700_dark" type="color"/>
+  <java-symbol name="system_accent3_800_dark" type="color"/>
+  <java-symbol name="system_accent3_900_dark" type="color"/>
+  <java-symbol name="system_accent3_1000_dark" type="color"/>
+  <java-symbol name="system_neutral1_0_dark" type="color"/>
+  <java-symbol name="system_neutral1_10_dark" type="color"/>
+  <java-symbol name="system_neutral1_50_dark" type="color"/>
+  <java-symbol name="system_neutral1_100_dark" type="color"/>
+  <java-symbol name="system_neutral1_200_dark" type="color"/>
+  <java-symbol name="system_neutral1_300_dark" type="color"/>
+  <java-symbol name="system_neutral1_400_dark" type="color"/>
+  <java-symbol name="system_neutral1_500_dark" type="color"/>
+  <java-symbol name="system_neutral1_600_dark" type="color"/>
+  <java-symbol name="system_neutral1_700_dark" type="color"/>
+  <java-symbol name="system_neutral1_800_dark" type="color"/>
+  <java-symbol name="system_neutral1_900_dark" type="color"/>
+  <java-symbol name="system_neutral1_1000_dark" type="color"/>
+  <java-symbol name="system_neutral2_0_dark" type="color"/>
+  <java-symbol name="system_neutral2_10_dark" type="color"/>
+  <java-symbol name="system_neutral2_50_dark" type="color"/>
+  <java-symbol name="system_neutral2_100_dark" type="color"/>
+  <java-symbol name="system_neutral2_200_dark" type="color"/>
+  <java-symbol name="system_neutral2_300_dark" type="color"/>
+  <java-symbol name="system_neutral2_400_dark" type="color"/>
+  <java-symbol name="system_neutral2_500_dark" type="color"/>
+  <java-symbol name="system_neutral2_600_dark" type="color"/>
+  <java-symbol name="system_neutral2_700_dark" type="color"/>
+  <java-symbol name="system_neutral2_800_dark" type="color"/>
+  <java-symbol name="system_neutral2_900_dark" type="color"/>
+  <java-symbol name="system_neutral2_1000_dark" type="color"/>
+  <java-symbol name="system_error_0_dark" type="color"/>
+  <java-symbol name="system_error_10_dark" type="color"/>
+  <java-symbol name="system_error_50_dark" type="color"/>
+  <java-symbol name="system_error_100_dark" type="color"/>
+  <java-symbol name="system_error_200_dark" type="color"/>
+  <java-symbol name="system_error_300_dark" type="color"/>
+  <java-symbol name="system_error_400_dark" type="color"/>
+  <java-symbol name="system_error_500_dark" type="color"/>
+  <java-symbol name="system_error_600_dark" type="color"/>
+  <java-symbol name="system_error_700_dark" type="color"/>
+  <java-symbol name="system_error_800_dark" type="color"/>
+  <java-symbol name="system_error_900_dark" type="color"/>
+  <java-symbol name="system_error_1000_dark" type="color"/>
 
-  <java-symbol name="system_widget_background_light" type="color"/>
-  <java-symbol name="system_clock_hour_light" type="color"/>
-  <java-symbol name="system_clock_minute_light" type="color"/>
-  <java-symbol name="system_clock_second_light" type="color"/>
-  <java-symbol name="system_theme_app_light" type="color"/>
-  <java-symbol name="system_on_theme_app_light" type="color"/>
-  <java-symbol name="system_theme_app_ring_light" type="color"/>
-  <java-symbol name="system_theme_notif_light" type="color"/>
+  <java-symbol name="materialColorBackground" type="color"/>
+  <java-symbol name="materialColorControlActivated" type="color"/>
+  <java-symbol name="materialColorControlHighlight" type="color"/>
+  <java-symbol name="materialColorControlNormal" type="color"/>
+  <java-symbol name="materialColorError" type="color"/>
+  <java-symbol name="materialColorErrorContainer" type="color"/>
+  <java-symbol name="materialColorErrorDim" type="color"/>
+  <java-symbol name="materialColorInverseOnSurface" type="color"/>
+  <java-symbol name="materialColorInversePrimary" type="color"/>
+  <java-symbol name="materialColorInverseSurface" type="color"/>
+  <java-symbol name="materialColorOnBackground" type="color"/>
+  <java-symbol name="materialColorOnError" type="color"/>
+  <java-symbol name="materialColorOnErrorContainer" type="color"/>
+  <java-symbol name="materialColorOnPrimary" type="color"/>
+  <java-symbol name="materialColorOnPrimaryContainer" type="color"/>
+  <java-symbol name="materialColorOnSecondary" type="color"/>
+  <java-symbol name="materialColorOnSecondaryContainer" type="color"/>
+  <java-symbol name="materialColorOnSurface" type="color"/>
+  <java-symbol name="materialColorOnSurfaceVariant" type="color"/>
+  <java-symbol name="materialColorOnTertiary" type="color"/>
+  <java-symbol name="materialColorOnTertiaryContainer" type="color"/>
+  <java-symbol name="materialColorOutline" type="color"/>
+  <java-symbol name="materialColorOutlineVariant" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorError" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorNeutral" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorNeutralVariant" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorPrimary" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorSecondary" type="color"/>
+  <java-symbol name="materialColorPaletteKeyColorTertiary" type="color"/>
+  <java-symbol name="materialColorPrimary" type="color"/>
+  <java-symbol name="materialColorPrimaryContainer" type="color"/>
+  <java-symbol name="materialColorPrimaryDim" type="color"/>
+  <java-symbol name="materialColorScrim" type="color"/>
+  <java-symbol name="materialColorSecondary" type="color"/>
+  <java-symbol name="materialColorSecondaryContainer" type="color"/>
+  <java-symbol name="materialColorSecondaryDim" type="color"/>
+  <java-symbol name="materialColorShadow" type="color"/>
+  <java-symbol name="materialColorSurface" type="color"/>
+  <java-symbol name="materialColorSurfaceBright" type="color"/>
+  <java-symbol name="materialColorSurfaceContainer" type="color"/>
+  <java-symbol name="materialColorSurfaceContainerHigh" type="color"/>
+  <java-symbol name="materialColorSurfaceContainerHighest" type="color"/>
+  <java-symbol name="materialColorSurfaceContainerLow" type="color"/>
+  <java-symbol name="materialColorSurfaceContainerLowest" type="color"/>
+  <java-symbol name="materialColorSurfaceDim" type="color"/>
+  <java-symbol name="materialColorSurfaceTint" type="color"/>
+  <java-symbol name="materialColorSurfaceVariant" type="color"/>
+  <java-symbol name="materialColorTertiary" type="color"/>
+  <java-symbol name="materialColorTertiaryContainer" type="color"/>
+  <java-symbol name="materialColorTertiaryDim" type="color"/>
+  <java-symbol name="materialColorTextHintInverse" type="color"/>
+  <java-symbol name="materialColorTextPrimaryInverse" type="color"/>
+  <java-symbol name="materialColorTextPrimaryInverseDisableOnly" type="color"/>
+  <java-symbol name="materialColorTextSecondaryAndTertiaryInverse" type="color"/>
+  <java-symbol name="materialColorTextSecondaryAndTertiaryInverseDisabled" type="color"/>
+  <java-symbol name="materialColorOnPrimaryFixed" type="color"/>
+  <java-symbol name="materialColorOnPrimaryFixedVariant" type="color"/>
+  <java-symbol name="materialColorOnSecondaryFixed" type="color"/>
+  <java-symbol name="materialColorOnSecondaryFixedVariant" type="color"/>
+  <java-symbol name="materialColorOnTertiaryFixed" type="color"/>
+  <java-symbol name="materialColorOnTertiaryFixedVariant" type="color"/>
+  <java-symbol name="materialColorPrimaryFixed" type="color"/>
+  <java-symbol name="materialColorPrimaryFixedDim" type="color"/>
+  <java-symbol name="materialColorSecondaryFixed" type="color"/>
+  <java-symbol name="materialColorSecondaryFixedDim" type="color"/>
+  <java-symbol name="materialColorTertiaryFixed" type="color"/>
+  <java-symbol name="materialColorTertiaryFixedDim" type="color"/>
+  <java-symbol name="customColorBrandA" type="color"/>
+  <java-symbol name="customColorBrandB" type="color"/>
+  <java-symbol name="customColorBrandC" type="color"/>
+  <java-symbol name="customColorBrandD" type="color"/>
+  <java-symbol name="customColorClockHour" type="color"/>
+  <java-symbol name="customColorClockMinute" type="color"/>
+  <java-symbol name="customColorClockSecond" type="color"/>
+  <java-symbol name="customColorOnShadeActive" type="color"/>
+  <java-symbol name="customColorOnShadeActiveVariant" type="color"/>
+  <java-symbol name="customColorOnShadeInactive" type="color"/>
+  <java-symbol name="customColorOnShadeInactiveVariant" type="color"/>
+  <java-symbol name="customColorOnThemeApp" type="color"/>
+  <java-symbol name="customColorOverviewBackground" type="color"/>
+  <java-symbol name="customColorShadeActive" type="color"/>
+  <java-symbol name="customColorShadeDisabled" type="color"/>
+  <java-symbol name="customColorShadeInactive" type="color"/>
+  <java-symbol name="customColorThemeApp" type="color"/>
+  <java-symbol name="customColorThemeAppRing" type="color"/>
+  <java-symbol name="customColorThemeNotif" type="color"/>
+  <java-symbol name="customColorUnderSurface" type="color"/>
+  <java-symbol name="customColorWeatherTemp" type="color"/>
+  <java-symbol name="customColorWidgetBackground" type="color"/>
+  <java-symbol name="customColorSurfaceEffect0" type="color"/>
+  <java-symbol name="customColorSurfaceEffect1" type="color"/>
+  <java-symbol name="customColorSurfaceEffect2" type="color"/>
+  <java-symbol name="customColorSurfaceEffect3" type="color"/>
+  <java-symbol name="customColorSurfaceEffect0Fallback" type="color"/>
+
   <java-symbol name="system_brand_a_light" type="color"/>
   <java-symbol name="system_brand_b_light" type="color"/>
   <java-symbol name="system_brand_c_light" type="color"/>
   <java-symbol name="system_brand_d_light" type="color"/>
-  <java-symbol name="system_under_surface_light" type="color"/>
-  <java-symbol name="system_shade_active_light" type="color"/>
+  <java-symbol name="system_clock_hour_light" type="color"/>
+  <java-symbol name="system_clock_minute_light" type="color"/>
+  <java-symbol name="system_clock_second_light" type="color"/>
   <java-symbol name="system_on_shade_active_light" type="color"/>
   <java-symbol name="system_on_shade_active_variant_light" type="color"/>
-  <java-symbol name="system_shade_inactive_light" type="color"/>
   <java-symbol name="system_on_shade_inactive_light" type="color"/>
   <java-symbol name="system_on_shade_inactive_variant_light" type="color"/>
-  <java-symbol name="system_shade_disabled_light" type="color"/>
+  <java-symbol name="system_on_theme_app_light" type="color"/>
   <java-symbol name="system_overview_background_light" type="color"/>
-  <java-symbol name="system_widget_background_dark" type="color"/>
-  <java-symbol name="system_clock_hour_dark" type="color"/>
-  <java-symbol name="system_clock_minute_dark" type="color"/>
-  <java-symbol name="system_clock_second_dark" type="color"/>
-  <java-symbol name="system_theme_app_dark" type="color"/>
-  <java-symbol name="system_on_theme_app_dark" type="color"/>
-  <java-symbol name="system_theme_app_ring_dark" type="color"/>
-  <java-symbol name="system_theme_notif_dark" type="color"/>
+  <java-symbol name="system_shade_active_light" type="color"/>
+  <java-symbol name="system_shade_disabled_light" type="color"/>
+  <java-symbol name="system_shade_inactive_light" type="color"/>
+  <java-symbol name="system_surface_effect_0_light" type="color"/>
+  <java-symbol name="system_surface_effect_0_fallback_light" type="color"/>
+  <java-symbol name="system_surface_effect_1_light" type="color"/>
+  <java-symbol name="system_surface_effect_2_light" type="color"/>
+  <java-symbol name="system_surface_effect_3_light" type="color"/>
+  <java-symbol name="system_theme_app_light" type="color"/>
+  <java-symbol name="system_theme_app_ring_light" type="color"/>
+  <java-symbol name="system_theme_notif_light" type="color"/>
+  <java-symbol name="system_under_surface_light" type="color"/>
+  <java-symbol name="system_weather_temp_light" type="color"/>
+  <java-symbol name="system_widget_background_light" type="color"/>
+
   <java-symbol name="system_brand_a_dark" type="color"/>
   <java-symbol name="system_brand_b_dark" type="color"/>
   <java-symbol name="system_brand_c_dark" type="color"/>
   <java-symbol name="system_brand_d_dark" type="color"/>
-  <java-symbol name="system_under_surface_dark" type="color"/>
-  <java-symbol name="system_shade_active_dark" type="color"/>
+  <java-symbol name="system_clock_hour_dark" type="color"/>
+  <java-symbol name="system_clock_minute_dark" type="color"/>
+  <java-symbol name="system_clock_second_dark" type="color"/>
   <java-symbol name="system_on_shade_active_dark" type="color"/>
   <java-symbol name="system_on_shade_active_variant_dark" type="color"/>
-  <java-symbol name="system_shade_inactive_dark" type="color"/>
   <java-symbol name="system_on_shade_inactive_dark" type="color"/>
   <java-symbol name="system_on_shade_inactive_variant_dark" type="color"/>
-  <java-symbol name="system_shade_disabled_dark" type="color"/>
+  <java-symbol name="system_on_theme_app_dark" type="color"/>
   <java-symbol name="system_overview_background_dark" type="color"/>
+  <java-symbol name="system_shade_active_dark" type="color"/>
+  <java-symbol name="system_shade_disabled_dark" type="color"/>
+  <java-symbol name="system_shade_inactive_dark" type="color"/>
+  <java-symbol name="system_surface_effect_0_dark" type="color"/>
+  <java-symbol name="system_surface_effect_0_fallback_dark" type="color"/>
+  <java-symbol name="system_surface_effect_1_dark" type="color"/>
+  <java-symbol name="system_surface_effect_2_dark" type="color"/>
+  <java-symbol name="system_surface_effect_3_dark" type="color"/>
+  <java-symbol name="system_theme_app_dark" type="color"/>
+  <java-symbol name="system_theme_app_ring_dark" type="color"/>
+  <java-symbol name="system_theme_notif_dark" type="color"/>
+  <java-symbol name="system_under_surface_dark" type="color"/>
+  <java-symbol name="system_weather_temp_dark" type="color"/>
+  <java-symbol name="system_widget_background_dark" type="color"/>
+
+  <java-symbol name="semanticGreenContainerLow" type="color"/>
+  <java-symbol name="semanticGreenOnContainerLow" type="color"/>
+  <java-symbol name="semanticGreenContainer" type="color"/>
+  <java-symbol name="semanticGreenOnContainer" type="color"/>
+  <java-symbol name="semanticGreenOnContainerVariant" type="color"/>
+  <java-symbol name="semanticGreenContainerHigh" type="color"/>
+  <java-symbol name="semanticGreenOnContainerHigh" type="color"/>
+  <java-symbol name="semanticGreenOnSurface" type="color"/>
+  <java-symbol name="semanticGreenOnSurfaceVariant" type="color"/>
+  <java-symbol name="semanticGreenSurfaceContainerLow" type="color"/>
+  <java-symbol name="semanticGreenSurfaceContainer" type="color"/>
+  <java-symbol name="semanticGreenSurfaceContainerHigh" type="color"/>
+  <java-symbol name="semanticGreenSurfaceContainerHighest" type="color"/>
+  <java-symbol name="semanticYellowContainerLow" type="color"/>
+  <java-symbol name="semanticYellowOnContainerLow" type="color"/>
+  <java-symbol name="semanticYellowContainer" type="color"/>
+  <java-symbol name="semanticYellowOnContainer" type="color"/>
+  <java-symbol name="semanticYellowContainerHigh" type="color"/>
+  <java-symbol name="semanticYellowOnContainerHigh" type="color"/>
+  <java-symbol name="semanticYellowOnSurface" type="color"/>
+  <java-symbol name="semanticYellowOnSurfaceVariant" type="color"/>
+  <java-symbol name="semanticYellowSurfaceContainerLow" type="color"/>
+  <java-symbol name="semanticYellowSurfaceContainer" type="color"/>
+  <java-symbol name="semanticYellowSurfaceContainerHigh" type="color"/>
+  <java-symbol name="semanticYellowSurfaceContainerHighest" type="color"/>
+  <java-symbol name="semanticRedContainerLow" type="color"/>
+  <java-symbol name="semanticRedOnContainerLow" type="color"/>
+  <java-symbol name="semanticRedContainer" type="color"/>
+  <java-symbol name="semanticRedOnContainer" type="color"/>
+  <java-symbol name="semanticRedOnContainerVariant" type="color"/>
+  <java-symbol name="semanticRedContainerHigh" type="color"/>
+  <java-symbol name="semanticRedOnContainerHigh" type="color"/>
+  <java-symbol name="semanticRedOnSurface" type="color"/>
+  <java-symbol name="semanticRedOnSurfaceVariant" type="color"/>
+  <java-symbol name="semanticRedSurfaceContainerLow" type="color"/>
+  <java-symbol name="semanticRedSurfaceContainer" type="color"/>
+  <java-symbol name="semanticRedSurfaceContainerHigh" type="color"/>
+  <java-symbol name="semanticRedSurfaceContainerHighest" type="color"/>
+  <java-symbol name="semanticBlueContainerLow" type="color"/>
+  <java-symbol name="semanticBlueOnContainerLow" type="color"/>
+  <java-symbol name="semanticBlueContainer" type="color"/>
+  <java-symbol name="semanticBlueOnContainer" type="color"/>
+  <java-symbol name="semanticBlueOnContainerVariant" type="color"/>
+  <java-symbol name="semanticBlueContainerHigh" type="color"/>
+  <java-symbol name="semanticBlueOnContainerHigh" type="color"/>
+  <java-symbol name="semanticBlueOnSurface" type="color"/>
+  <java-symbol name="semanticBlueOnSurfaceVariant" type="color"/>
+  <java-symbol name="semanticBlueSurfaceContainerLow" type="color"/>
+  <java-symbol name="semanticBlueSurfaceContainer" type="color"/>
+  <java-symbol name="semanticBlueSurfaceContainerHigh" type="color"/>
+  <java-symbol name="semanticBlueSurfaceContainerHighest" type="color"/>
 
   <java-symbol type="attr" name="actionModeUndoDrawable" />
   <java-symbol type="attr" name="actionModeRedoDrawable" />
 
   <!-- Remaining symbols for Themes -->
-  <java-symbol type="style" name="Theme.DeviceDefault.Autofill.Save" />
-  <java-symbol type="style" name="Theme.DeviceDefault.AutofillHalfScreenDialogButton" />
-  <java-symbol type="style" name="Theme.DeviceDefault.AutofillHalfScreenDialogList" />
   <java-symbol type="style" name="Theme.DeviceDefault.DayNight" />
   <java-symbol type="style" name="Theme.DeviceDefault.Dialog.Alert.DayNight" />
   <java-symbol type="style" name="Theme.DeviceDefault.Dialog.FixedSize" />
@@ -5436,7 +6064,6 @@
   <java-symbol type="style" name="Theme.DeviceDefault.NoActionBar.Overscan" />
   <java-symbol type="style" name="Theme.DeviceDefault.NoActionBar.TranslucentDecor" />
   <java-symbol type="style" name="Theme.DeviceDefault.NoActionBar" />
-  <java-symbol type="style" name="Theme.DeviceDefault.Notification" />
   <java-symbol type="style" name="Theme.DeviceDefault.Panel" />
   <java-symbol type="style" name="Theme.DeviceDefault.ResolverCommon" />
   <java-symbol type="style" name="Theme.DeviceDefault.SearchBar" />
@@ -5468,15 +6095,84 @@
   <java-symbol type="bool" name="config_enable_a11y_fullscreen_magnification_overscroll_handler" />
   <java-symbol type="dimen" name="accessibility_fullscreen_magnification_gesture_edge_slop" />
 
+  <!-- Accessibility autoclick related -->
+  <java-symbol type="layout" name="accessibility_autoclick_type_panel" />
+  <java-symbol type="string" name="accessibility_autoclick_type_settings_panel_title" />
+  <java-symbol type="string" name="accessibility_autoclick_left_click" />
+  <java-symbol type="string" name="accessibility_autoclick_right_click" />
+  <java-symbol type="string" name="accessibility_autoclick_double_click" />
+  <java-symbol type="string" name="accessibility_autoclick_drag" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll" />
+  <java-symbol type="string" name="accessibility_autoclick_long_press" />
+  <java-symbol type="string" name="accessibility_autoclick_pause" />
+  <java-symbol type="string" name="accessibility_autoclick_resume" />
+  <java-symbol type="string" name="accessibility_autoclick_position" />
+  <java-symbol type="dimen" name="accessibility_autoclick_type_panel_button_spacing" />
+  <java-symbol type="dimen" name="accessibility_autoclick_type_panel_button_size" />
+  <java-symbol type="dimen" name="accessibility_autoclick_type_panel_divider_height" />
+  <java-symbol type="dimen" name="accessibility_autoclick_type_panel_divider_width" />
+  <java-symbol type="dimen" name="accessibility_autoclick_panel_resting_elevation" />
+  <java-symbol type="dimen" name="accessibility_autoclick_panel_hover_elevation" />
+  <java-symbol type="id" name="accessibility_autoclick_type_panel" />
+  <java-symbol type="id" name="accessibility_autoclick_button_group_container" />
+  <java-symbol type="id" name="accessibility_autoclick_click_type_button_group_container" />
+  <java-symbol type="id" name="accessibility_autoclick_left_click_button" />
+  <java-symbol type="id" name="accessibility_autoclick_right_click_button" />
+  <java-symbol type="id" name="accessibility_autoclick_double_click_button" />
+  <java-symbol type="id" name="accessibility_autoclick_drag_button" />
+  <java-symbol type="id" name="accessibility_autoclick_scroll_button" />
+  <java-symbol type="id" name="accessibility_autoclick_long_press_button" />
+  <java-symbol type="id" name="accessibility_autoclick_pause_button" />
+  <java-symbol type="id" name="accessibility_autoclick_position_button" />
+  <java-symbol type="drawable" name="accessibility_autoclick_pause" />
+  <java-symbol type="drawable" name="accessibility_autoclick_resume" />
+  <java-symbol type="drawable" name="ic_accessibility_autoclick" />
+  <java-symbol type="drawable" name="ic_accessibility_mouse_keys" />
+  <java-symbol type="drawable" name="accessibility_autoclick_position_top_left" />
+  <java-symbol type="drawable" name="accessibility_autoclick_position_top_right" />
+  <java-symbol type="drawable" name="accessibility_autoclick_position_bottom_left" />
+  <java-symbol type="drawable" name="accessibility_autoclick_position_bottom_right" />
+
+  <!-- Accessibility autoclick scroll panel related -->
+  <java-symbol type="layout" name="accessibility_autoclick_scroll_panel" />
+  <java-symbol type="dimen" name="accessibility_autoclick_scroll_panel_button_size" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_up" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_down" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_left" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_right" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_exit" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_up_background" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_down_background" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_left_background" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_right_background" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_exit_background" />
+  <java-symbol type="drawable" name="accessibility_autoclick_scroll_panel_container" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_up" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_down" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_left" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_right" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_exit" />
+  <java-symbol type="string" name="accessibility_autoclick_scroll_panel_title" />
+  <java-symbol type="id" name="accessibility_autoclick_scroll_panel" />
+  <java-symbol type="id" name="scroll_up" />
+  <java-symbol type="id" name="scroll_down" />
+  <java-symbol type="id" name="scroll_left" />
+  <java-symbol type="id" name="scroll_right" />
+  <java-symbol type="id" name="scroll_exit" />
+
   <!-- For HapticFeedbackConstants configurability defined at HapticFeedbackCustomization -->
   <java-symbol type="string" name="config_hapticFeedbackCustomizationFile" />
   <java-symbol type="xml" name="haptic_feedback_customization" />
   <java-symbol type="xml" name="haptic_feedback_customization_source_rotary_encoder" />
   <java-symbol type="xml" name="haptic_feedback_customization_source_touchscreen" />
+  <java-symbol type="xml" name="haptic_feedback_customization_usage_gesture_input" />
 
   <!-- For ActivityManager PSS profiling configurability -->
   <java-symbol type="bool" name="config_am_disablePssProfiling" />
   <java-symbol type="dimen" name="config_am_pssToRssThresholdModifier" />
+
+  <!-- For OomAdjuster cached app tiers configurability -->
+  <java-symbol type="integer" name="config_am_tieredCachedAdjUiTierSize" />
 
   <java-symbol type="raw" name="default_ringtone_vibration_effect" />
 
@@ -5484,6 +6180,7 @@
   <java-symbol type="drawable" name="activity_embedding_divider_handle" />
   <java-symbol type="dimen" name="activity_embedding_divider_touch_target_width" />
   <java-symbol type="dimen" name="activity_embedding_divider_touch_target_height" />
+  <java-symbol type="string" name="activity_embedding_divider_drag_handle_description" />
 
   <!-- Whether we order unlocking and waking -->
   <java-symbol type="bool" name="config_orderUnlockAndWake" />
@@ -5514,15 +6211,51 @@
   <!-- System notification for satellite service -->
   <java-symbol type="string" name="satellite_notification_title" />
   <java-symbol type="string" name="satellite_notification_summary" />
+  <java-symbol type="string" name="satellite_notification_summary_with_data" />
   <java-symbol type="string" name="satellite_notification_manual_title" />
   <java-symbol type="string" name="satellite_notification_manual_summary" />
   <java-symbol type="string" name="satellite_notification_open_message" />
   <java-symbol type="string" name="satellite_notification_how_it_works" />
+  <java-symbol type="string" name="satellite_manual_selection_state_popup_title" />
+  <java-symbol type="string" name="satellite_manual_selection_state_popup_message" />
+  <java-symbol type="string" name="satellite_manual_selection_state_popup_ok" />
+  <java-symbol type="string" name="satellite_manual_selection_state_popup_cancel" />
   <java-symbol type="drawable" name="ic_satellite_alt_24px" />
   <java-symbol type="drawable" name="ic_android_satellite_24px" />
+  <java-symbol type="string" name="satellite_sos_available_notification_title" />
+  <java-symbol type="string" name="satellite_sos_available_notification_summary" />
+  <java-symbol type="string" name="satellite_sos_not_in_allowed_region_notification_title" />
+  <java-symbol type="string" name="satellite_sos_not_in_allowed_region_notification_summary" />
+  <java-symbol type="string" name="satellite_sos_not_supported_notification_title" />
+  <java-symbol type="string" name="satellite_sos_not_supported_notification_summary" />
+  <java-symbol type="string" name="satellite_sos_not_provisioned_notification_title" />
+  <java-symbol type="string" name="satellite_sos_not_provisioned_notification_summary" />
+  <java-symbol type="string" name="satellite_sos_unsupported_default_sms_app_notification_title" />
+  <java-symbol type="string" name="satellite_sos_unsupported_default_sms_app_notification_summary" />
+  <java-symbol type="string" name="satellite_sos_location_disabled_notification_title" />
+  <java-symbol type="string" name="satellite_sos_location_disabled_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_available_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_available_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_not_in_allowed_region_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_not_in_allowed_region_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_not_supported_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_not_supported_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_not_provisioned_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_not_provisioned_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_unsupported_default_sms_app_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_unsupported_default_sms_app_notification_summary" />
+  <java-symbol type="string" name="satellite_messaging_location_disabled_notification_title" />
+  <java-symbol type="string" name="satellite_messaging_location_disabled_notification_summary" />
+  <java-symbol type="string" name="satellite_indicator" />
+  <java-symbol type="string" name="satellite_upsell_notification_title" />
+  <java-symbol type="string" name="satellite_upsell_notification_summary" />
+  <java-symbol type="string" name="satellite_upsell_notification_learn_more" />
+  <java-symbol type="string" name="satellite_upsell_notification_suppress" />
 
   <!-- DisplayManager configs. -->
   <java-symbol type="bool" name="config_evenDimmerEnabled" />
+  <java-symbol type="string" name="config_pluginsProviderJarPath" />
+  <java-symbol type="bool" name="config_displayBrightnessAsyncSensorReadingEnabled" />
 
   <java-symbol type="bool" name="config_watchlistUseFileHashesCache" />
   <java-symbol type="string" name="config_defaultContextualSearchPackageName" />
@@ -5532,6 +6265,10 @@
 
   <java-symbol type="string" name="unarchival_session_app_label" />
 
+  <java-symbol type="bool" name="config_appResolutionSwitchVoteDisabled" />
+
+  <java-symbol type="bool" name="config_highBrightnessModeControllerOverridden" />
+
   <!-- Whether WM DisplayContent supports high performance transitions -->
   <java-symbol type="bool" name="config_deviceSupportsHighPerfTransitions" />
 
@@ -5540,12 +6277,36 @@
   <!-- Whether desktop mode is supported on the current device  -->
   <java-symbol type="bool" name="config_isDesktopModeSupported" />
 
+  <!-- Whether the developer option for desktop mode is supported on the current device  -->
+  <java-symbol type="bool" name="config_isDesktopModeDevOptionSupported" />
+
+  <!-- Whether the current device's internal display can host desktop sessions.  -->
+  <java-symbol type="bool" name="config_canInternalDisplayHostDesktops" />
+
   <!-- Maximum number of active tasks on a given Desktop Windowing session. Set to 0 for unlimited. -->
   <java-symbol type="integer" name="config_maxDesktopWindowingActiveTasks"/>
+
+  <!-- Maximum number desks on a device running Desktop Windowing. Set to 0 for unlimited. -->
+  <java-symbol type="integer" name="config_maxDesktopWindowingDesks"/>
 
   <!-- Whether a display enters desktop mode by default when the windowing mode of the display's
        root TaskDisplayArea is set to WINDOWING_MODE_FREEFORM. -->
   <java-symbol type="bool" name="config_enterDesktopByDefaultOnFreeformDisplay" />
+
+  <!-- Whether the home screen should be shown behind freeform tasks in desktop mode. -->
+  <java-symbol type="bool" name="config_showHomeBehindDesktop" />
+
+  <!-- List of packages which should be exempt from desktop mode. -->
+  <java-symbol type="array" name="config_desktopExemptPackages" />
+
+  <!-- List of packages which should be excluded from transparency based desktop exemptions. -->
+  <java-symbol type="array" name="config_desktopTransparentExemptionIgnoreList" />
+
+  <!-- List of activities in the home package which should be allowed in desktop mode. -->
+  <java-symbol type="array" name="config_desktopHomePackageFreeformActivities" />
+
+  <!-- List of packages which default to launch in fullscreen on desktop. -->
+  <java-symbol type="array" name="config_desktopLaunchInFullscreenPackages" />
 
   <!-- Frame rate compatibility value for Wallpaper -->
   <java-symbol type="integer" name="config_wallpaperFrameRateCompatibility" />
@@ -5559,6 +6320,9 @@
 
   <!-- For PowerManagerService to determine whether to use auto-suspend mode -->
   <java-symbol type="bool" name="config_useAutoSuspend" />
+
+  <java-symbol type="array" name="config_computerControlKnownSuperAgents" />
+  <java-symbol type="string" name="config_computerControlReferenceDisplayPhysicalAddress" />
 
   <!-- Biometric dangling notification strings -->
   <java-symbol type="string" name="fingerprint_dangling_notification_title" />
@@ -5587,8 +6351,8 @@
   <java-symbol type="drawable" name="ic_zen_mode_type_schedule_calendar" />
   <java-symbol type="drawable" name="ic_zen_mode_type_schedule_time" />
   <java-symbol type="drawable" name="ic_zen_mode_type_theater" />
-  <java-symbol type="drawable" name="ic_zen_mode_type_unknown" />
   <java-symbol type="drawable" name="ic_zen_mode_type_special_dnd" />
+  <java-symbol type="drawable" name="ic_zen_mode_icon_train" />
 
   <!-- System notification for background user sound -->
   <java-symbol type="string" name="bg_user_sound_notification_title_alarm" />
@@ -5602,10 +6366,13 @@
   <java-symbol type="string" name="keyboard_shortcut_group_applications_calendar" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications_contacts" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications_email" />
+  <java-symbol type="string" name="keyboard_shortcut_group_applications_files" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications_maps" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications_music" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications_sms" />
   <java-symbol type="string" name="keyboard_shortcut_group_applications" />
+
+  <java-symbol type="integer" name="config_globalActionsDialogTimeout" />
 
   <!-- Fingerprint loe notification string -->
   <java-symbol type="string" name="fingerprint_loe_notification_msg" />
@@ -5615,4 +6382,248 @@
   <!-- Identity check strings -->
   <java-symbol type="string" name="identity_check_settings_action" />
   <java-symbol type="string" name="identity_check_settings_package_name" />
-</resources>
+
+  <!-- Intrusion detection event transport -->
+  <java-symbol type="string" name="config_intrusionDetectionEventTransport" />
+
+  <!-- Fingerprint screen off unlock config -->
+  <java-symbol type="bool" name="config_screen_off_udfps_enabled" />
+
+  <!-- Default toggle for fp screen of unlcok-->
+  <java-symbol type="bool" name="config_screen_off_udfps_default_on" />
+
+  <!-- Style for Material3. Will only be used for sdk 36 or above. -->
+  <java-symbol type="style" name="Widget.Material3" />
+  <java-symbol type="style" name="Widget.Material3.Button" />
+  <java-symbol type="style" name="Widget.Material3.Button.Filled" />
+  <java-symbol type="style" name="Widget.Material3.Button.FilledTonal" />
+  <java-symbol type="style" name="Widget.Material3.Button.Outlined" />
+  <java-symbol type="style" name="Widget.Material3.Button.Text" />
+
+  <!-- Style for Material3 AlertDialog. Will only be used for sdk 36 or above. -->
+  <java-symbol type="style" name="AlertDialog.Material3" />
+
+  <java-symbol type="bool" name="config_allowNormalBrightnessForDozePolicy" />
+
+  <!-- Material motion spec config tokens -->
+  <java-symbol type="integer" name="config_motionStandardFastSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionStandardFastEffectStiffness"/>
+  <java-symbol type="integer" name="config_motionStandardDefaultSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionStandardDefaultEffectStiffness"/>
+  <java-symbol type="integer" name="config_motionStandardSlowSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionStandardSlowEffectStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveFastSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveFastEffectStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveDefaultSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveDefaultEffectStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveSlowSpatialStiffness"/>
+  <java-symbol type="integer" name="config_motionExpressiveSlowEffectStiffness"/>
+  <java-symbol type="dimen" name="config_motionStandardFastSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionStandardFastEffectDamping"/>
+  <java-symbol type="dimen" name="config_motionStandardDefaultSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionStandardDefaultEffectDamping"/>
+  <java-symbol type="dimen" name="config_motionStandardSlowSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionStandardSlowEffectDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveFastSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveFastEffectDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveDefaultSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveDefaultEffectDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveSlowSpatialDamping"/>
+  <java-symbol type="dimen" name="config_motionExpressiveSlowEffectDamping"/>
+
+  <!-- List of protected packages that require biometric authentication for modification -->
+  <java-symbol type="array" name="config_biometric_protected_package_names" />
+
+  <!-- Material shape spec config tokens -->
+  <java-symbol type="dimen" name="config_shapeCornerRadiusXsmall"/>
+  <java-symbol type="dimen" name="config_shapeCornerRadiusSmall"/>
+  <java-symbol type="dimen" name="config_shapeCornerRadiusMedium"/>
+  <java-symbol type="dimen" name="config_shapeCornerRadiusLarge"/>
+  <java-symbol type="dimen" name="config_shapeCornerRadiusXlarge"/>
+
+  <!-- Whether the device supports Wi-Fi USD feature. -->
+  <java-symbol type="bool" name="config_deviceSupportsWifiUsd" />
+
+  <java-symbol type="array" name="config_notificationDefaultUnsupportedAdjustments" />
+  <java-symbol type="drawable" name="ic_notification_summarization" />
+  <java-symbol type="dimen" name="notification_collapsed_height_with_summarization" />
+
+  <!-- Device CMF Theming Settings -->
+  <java-symbol type="array" name="theming_defaults" />
+  <java-symbol type="array" name="theming_legacy_overlays" />
+
+  <java-symbol type="string" name="config_help_url_action_disabled_by_advanced_protection" />
+
+  <!-- Advanced Protection Service USB feature -->
+
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_notification_app_title" />
+
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_replug_notification_title" />
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_notification_title" />
+
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_replug_notification_text" />
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_data_notification_text" />
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_charge_notification_text" />
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_charge_data_notification_text" />
+
+  <java-symbol type="string" name="usb_apm_usb_plugged_in_when_locked_notification_silence_action_text" />
+
+  <java-symbol type="string" name="usb_apm_usb_notification_silenced_title" />
+  <java-symbol type="string" name="usb_apm_usb_notification_silenced_text" />
+
+  <java-symbol type="string" name="usb_apm_usb_suspicious_activity_notification_title" />
+  <java-symbol type="string" name="usb_apm_usb_suspicious_activity_notification_text" />
+
+  <java-symbol type="string" name="prefs_bugreport" />
+  <java-symbol type="string" name="key_warning_state" />
+  <java-symbol type="integer" name="bugreport_state_unknown" />
+  <java-symbol type="integer" name="bugreport_state_show" />
+  <java-symbol type="integer" name="bugreport_state_hide" />
+
+  <!-- Enable OEMs to support scale up anim across tasks.-->
+  <java-symbol type="bool" name="config_enableCrossTaskScaleUpAnimation" />
+
+  <!-- Default height of desktop view's header for desktop tasks on launch. -->
+  <java-symbol type="dimen" name="desktop_view_default_header_height" />
+  <!-- Default height of desktop view's large header for desktop tasks on launch. -->
+  <java-symbol type="dimen" name="desktop_view_default_large_header_height" />
+
+  <!-- The cascading offset in desktop mode. -->
+  <java-symbol type="dimen" name="desktop_mode_cascading_offset" />
+
+  <!-- Enable OEMs to support different frr notification target component activity -->
+  <java-symbol type="string" name="config_fingerprintFrrTargetComponent" />
+  <java-symbol type="string" name="fingerprint_frr_notification_title" />
+  <java-symbol type="string" name="fingerprint_frr_notification_msg" />
+
+  <!-- Default name for newly configured tv profile. -->
+  <java-symbol type="string" name="config_configured_tv_profile_name" />
+
+  <!-- Whether cv is available on the device. -->
+  <java-symbol type="bool" name="config_cv_available" />
+
+  <!-- The selection toolbar render service component name -->
+  <java-symbol type="string" name="config_systemUiSelectionToolbarRenderService" />
+
+  <!-- Whether Sys UI reboot UI is prioritized for reocvery triggered UI. -->
+  <java-symbol type="bool" name="config_prioritizeSysUiForRecoveryRebootUi" />
+
+  <!-- Maximum number of devices that allows for audio sharing. -->
+  <java-symbol type="integer" name="config_audio_sharing_maximum_sinks" />
+
+  <!-- Values for the user-configurable text cursor blink interval. -->
+  <java-symbol type="integer" name="def_accessibility_text_cursor_blink_interval_ms" />
+  <java-symbol type="integer" name="no_blink_accessibility_text_cursor_blink_interval_ms" />
+  <java-symbol type="array" name="accessibility_text_cursor_blink_intervals" />
+  <java-symbol type="string" name="no_blink_accessibility_text_cursor_blink_label" />
+  <java-symbol type="array" name="accessibility_text_cursor_blink_labels" />
+
+  <!-- Developer verification service provider -->
+  <java-symbol type="string" name="config_developerVerificationServiceProviderPackageName" />
+  <!-- Developer verification policy delegate -->
+  <java-symbol type="string" name="config_developerVerificationPolicyDelegatePackageName" />
+
+  <!-- Package and class info to bind to ProximityProviderService -->
+  <java-symbol type="string" name="proximity_provider_service_package_name" />
+  <java-symbol type="string" name="proximity_provider_service_class_name" />
+
+  <java-symbol type="string" name="exit_toast_on_long_press_escape" />
+
+
+  <!-- For partial sleep wake locks. -->
+  <java-symbol type="bool" name="config_allowPartialSleepWakeLocks" />
+  <java-symbol type="integer" name="config_maximumPartialSleepWakeLockDuration" />
+
+  <!-- For App Interaction -->
+  <java-symbol type="array" name="config_appInteractionDeviceAssistancePackages" />
+
+  <!-- For App Functions -->
+  <java-symbol type="array" name="config_defaultAppFunctionAgentAllowlist" />
+
+  <!-- Action for opening trusted location settings page -->
+  <java-symbol type="string" name="trusted_location_settings_action" />
+
+  <!-- For Interactive Doze -->
+  <java-symbol type="bool" name="config_enableInteractiveDoze" />
+
+  <!-- Whether to force color fade. -->
+  <java-symbol type="bool" name="config_forceColorFade" />
+
+  <!-- The location button render service component name -->
+  <java-symbol type="string" name="config_locationButtonRenderService" />
+
+  <!-- Whether user information setup is enabled in SuW. -->
+  <java-symbol type="bool" name="config_enableUserInfoSetupInSuw" />
+
+  <!-- Whether inset focus rings are enabled in SuW. -->
+  <java-symbol type="bool" name="config_enableInsetFocusRingsInSuw" />
+
+  <!-- Whether to keep the task on back pressed. -->
+  <java-symbol type="bool" name="config_alwaysMoveTaskToBackOnBackPressed" />
+
+  <!-- Whether to override wfc roaming mode while using ntn. -->
+  <java-symbol type="bool" name="config_override_wfc_roaming_mode_while_using_ntn" />
+
+  <!-- How long to wait from eligible to freeze to freezing an app (milliseconds) -->
+  <java-symbol type="integer" name="config_defaultFreezerDebounceTimeout" />
+
+  <!-- Whether contextual mode (e.g. Do Not Disturb Mode) sync is supported by this device. -->
+  <java-symbol type="bool" name="config_supportContextualModeSync"/>
+
+  <!-- Whether the native_serial service is supported by this device. -->
+  <java-symbol type="bool" name="config_supportNativeSerialService" />
+
+  <!-- Whether Airplane Mode sync is supported by this device. -->
+  <java-symbol type="bool" name="config_supportAirplaneModeSync"/>
+
+   <!-- The package name of the AllowlistProviderService -->
+   <java-symbol type="string" name="config_allowlistProviderServicePackage"/>
+
+  <!-- Whether Personal Context is enabled -->
+  <java-symbol type="bool" name ="config_enablePersonalContextManagerService"/>
+  <!-- If true, all personal context connects to must run in the PCC sandbox. If false, services
+  can also pass the check if they have allow-associations configured. -->
+  <java-symbol type="bool" name ="config_enableStrictPersonalContextPccNextCheck"/>
+  <!-- Packages allowed to publish context hints -->
+  <java-symbol type="array" name="config_allowlistPersonalContextHintPublishing" />
+  <!-- Packages allowed to receive context hints -->
+  <java-symbol type="array" name="config_allowlistPersonalContextHintReceiving" />
+  <!-- Packages allowed to publish context insights -->
+  <java-symbol type="array" name="config_allowlistPersonalContextInsightPublishing" />
+  <!-- Packages allowed to receive context insights -->
+  <java-symbol type="array" name="config_allowlistPersonalContextInsightReceiving" />
+  <!-- Packages allowed to register a visualizer -->
+  <java-symbol type="array" name="config_allowlistPersonalContextVisualizers" />
+  <!-- Packages allowed to filter for context insights -->
+  <java-symbol type="array" name="config_allowlistPersonalContextInsightFiltering" />
+
+  <!-- PersonalContext TextClassifier configuration -->
+  <java-symbol type="integer" name="config_textClassifierPersonalContextTimeoutMillis" />
+  <java-symbol type="integer" name="config_textClassifierPersonalContextMergeStrategy" />
+
+  <!-- Wallpaper Local Color Extraction configuration -->
+  <java-symbol type="bool" name="config_enableWallpaperLocalColorExtraction"/>
+
+  <!-- True if the default wallpaper should be used until the user is unlocked. -->
+  <java-symbol type="bool" name="config_useDefaultWallpaperUntilUnlocked"/>
+
+  <!-- Whether the Wear-specific charging experience is enabled -->
+  <java-symbol type="bool" name="config_wearChargingExperienceEnabled" />
+
+  <!-- Message for when screen brightness is overridden and cannot be adjusted -->
+  <java-symbol type="string" name="brightness_unable_adjust_msg" />
+
+  <!-- ART Service configuration -->
+  <java-symbol type="array" name="config_pr_dexopt_sync_forced_packages" />
+  <!-- CrossDeviceSync -->
+  <java-symbol type="string" name="airplane_mode_sync_notification_channel_name" />
+  <java-symbol type="string" name="airplane_mode_sync_notification_title" />
+  <java-symbol type="string" name="airplane_mode_sync_notification_content" />
+  <java-symbol type="string" name="apm_sync_notification_settings_action" />
+  <java-symbol type="string" name="do_not_disturb_sync_notification_channel_name" />
+  <java-symbol type="string" name="do_not_disturb_sync_notification_title" />
+  <java-symbol type="string" name="do_not_disturb_sync_notification_content" />
+  <java-symbol type="drawable" name="ic_cross_device_sync_airplane" />
+  <!-- Disable the Video Capability over IWLAN when Wi-Fi Calling is turned off  -->
+  <java-symbol type="bool" name="config_disable_video_capability_when_wfc_off" />
+  </resources>

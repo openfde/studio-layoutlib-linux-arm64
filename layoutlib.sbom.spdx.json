@@ -3,37 +3,37 @@
     "dataLicense": "CC0-1.0",
     "SPDXID": "SPDXRef-DOCUMENT",
     "name": "LayoutLib",
-    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2025-03-10T15:37:35Z",
+    "documentNamespace": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib-2026-10-29T12:37:03Z",
     "creationInfo": {
         "creators": [
             "Organization: Google LLC",
             "Person: jgaillard@google.com"
         ],
-        "created": "2025-03-10T15:37:35Z"
+        "created": "2026-10-29T12:37:03Z"
     },
     "externalDocumentRefs": [
         {
             "externalDocumentId": "DocumentRef-layoutlib",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/Android/sdk_phone64_arm64/emu64a:15/ALR2.241014.024/13187543:userdebug/test-keys/layoutlib",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/Android/sdk_phone64_arm64/emu64a:17/CLR2.260407.054/16755582:userdebug/test-keys/layoutlib",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "e84af1f0429f29f5122fcbb062f0c4ecb8a71afe"
+                "checksumValue": "cc79b8ba4c89649d639247916b7b91c4b6498c8b"
             }
         },
         {
             "externalDocumentId": "DocumentRef-layoutlib-mac",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2025-03-10T15:37:35Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/mac-2026-10-29T12:37:03Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "b899b929a287290fd3a21ed6b81ff4e5699a340b"
+                "checksumValue": "a535ff0767ea833020bdb9a3bdb53649d5919de4"
             }
         },
         {
             "externalDocumentId": "DocumentRef-framework-res",
-            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2025-03-10T15:37:35Z",
+            "spdxDocument": "https://www.google.com/sbom/spdx/android/AndroidStudio/LayoutLib/framework_res-2026-10-29T12:37:03Z",
             "checksum": {
                 "algorithm": "SHA1",
-                "checksumValue": "032d7286079e641f7356643a080857b6262927b8"
+                "checksumValue": "8fd05f621a487958e91c3a1da760931c8bf9a692"
             }
         }
     ],
